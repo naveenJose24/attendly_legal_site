@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ta-IN" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>அட்டெண்டன்ஸ் கால்குலேட்டர்: எத்தனை வகுப்புகளைத் தவறவிடலாம்? (75%)</title>
+  <meta name="description" content="இலவச 75% அட்டெண்டன்ஸ் கால்குலேட்டர். உங்கள் வருகை சதவீதம், எத்தனை வகுப்புகளைத் தவறவிடலாம், இலக்கை அடைய எத்தனை வகுப்புகளில் கலந்துகொள்ள வேண்டும் என்று பாருங்கள்.">
+  <link rel="canonical" href="https://attendly.appgenie.in/ta/attendance-calculator">
+  <link rel="alternate" hreflang="en-IN" href="https://attendly.appgenie.in/attendance-calculator">
+  <link rel="alternate" hreflang="hi-IN" href="https://attendly.appgenie.in/hi/attendance-calculator">
+  <link rel="alternate" hreflang="ml-IN" href="https://attendly.appgenie.in/ml/attendance-calculator">
+  <link rel="alternate" hreflang="ta-IN" href="https://attendly.appgenie.in/ta/attendance-calculator">
+  <link rel="alternate" hreflang="te-IN" href="https://attendly.appgenie.in/te/attendance-calculator">
+  <link rel="alternate" hreflang="kn-IN" href="https://attendly.appgenie.in/kn/attendance-calculator">
+  <link rel="alternate" hreflang="bn-IN" href="https://attendly.appgenie.in/bn/attendance-calculator">
+  <link rel="alternate" hreflang="ar" href="https://attendly.appgenie.in/ar/attendance-calculator">
+  <link rel="alternate" hreflang="x-default" href="https://attendly.appgenie.in/attendance-calculator">
+  <link rel="icon" type="image/png" href="../assets/attendly-logo-transparent.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ta_IN">
+  <meta property="og:title" content="அட்டெண்டன்ஸ் கால்குலேட்டர்: எத்தனை வகுப்புகளைத் தவறவிடலாம்? (75%)">
+  <meta property="og:description" content="இலவச 75% அட்டெண்டன்ஸ் கால்குலேட்டர். உங்கள் வருகை சதவீதம், எத்தனை வகுப்புகளைத் தவறவிடலாம், இலக்கை அடைய எத்தனை வகுப்புகளில் கலந்துகொள்ள வேண்டும் என்று பாருங்கள்.">
+  <meta property="og:url" content="https://attendly.appgenie.in/ta/attendance-calculator">
+  <meta property="og:site_name" content="Attendly">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css"><style>:root{--script-font:'Noto Sans Tamil'}
+    .calc{width:min(calc(100% - 48px),920px);margin:0 auto 60px;padding:clamp(24px,5vw,48px);border:1px solid var(--rule);border-radius:24px;background:var(--white);box-shadow:var(--shadow)}
+    .calc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+    .calc label{display:block;color:var(--muted);font-size:12px;font-weight:500}
+    .calc input{width:100%;margin-top:8px;padding:14px 16px;border:1px solid var(--rule);border-radius:14px;background:var(--paper);color:var(--ink);font:600 20px 'Lexend',system-ui,sans-serif}
+    .calc input:focus{outline:3px solid #c9c7ff;border-color:var(--blue)}
+    .calc-result{margin-top:26px;display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;padding:24px;border-radius:18px;background:var(--lilac)}
+    .calc-pct{font-family:'Fraunces',Georgia,serif;font-size:clamp(52px,9vw,78px);font-weight:600;line-height:1;letter-spacing:-.06em;color:var(--blue)}
+    .calc-pct.low{color:#e06f58}
+    .calc-msg{margin:0;font-size:16px;font-weight:500}
+    .calc-sub{margin:6px 0 0;color:var(--muted);font-size:13px}
+    .calc-error{color:#c0392b}
+    @media(max-width:640px){.calc-grid{grid-template-columns:1fr}.calc-result{grid-template-columns:1fr;gap:10px}.calc{width:min(calc(100% - 32px),920px)}}
+
+    .bands{width:100%;border-collapse:collapse;margin:14px 0 8px;font-size:15px}
+    .bands th,.bands td{padding:12px 14px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+    .bands th{font-weight:600;white-space:nowrap}
+    .college-links{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+    .college-links a{padding:8px 14px;border:1px solid var(--rule);border-radius:999px;text-decoration:none}</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "அட்டெண்டன்ஸ் கால்குலேட்டர்", "url": "https://attendly.appgenie.in/ta/attendance-calculator", "inLanguage": "ta-IN", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "இலவச 75% அட்டெண்டன்ஸ் கால்குலேட்டர். உங்கள் வருகை சதவீதம், எத்தனை வகுப்புகளைத் தவறவிடலாம், இலக்கை அடைய எத்தனை வகுப்புகளில் கலந்துகொள்ள வேண்டும் என்று பாருங்கள்.", "publisher": {"@type": "Organization", "name": "AppGenie", "url": "https://appgenie.in/", "sameAs": ["https://www.instagram.com/appgenie.in/", "https://www.linkedin.com/company/147061982/"]}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ta-IN", "mainEntity": [{"@type": "Question", "name": "என் வருகை சதவீதத்தை எப்படிக் கணக்கிடுவது?", "acceptedAnswer": {"@type": "Answer", "text": "கலந்துகொண்ட வகுப்புகளை நடந்த மொத்த வகுப்புகளால் வகுத்து 100 ஆல் பெருக்குங்கள். உதாரணமாக, 60 இல் 45 என்பது 75%."}}, {"@type": "Question", "name": "75% வைத்துக்கொண்டு எத்தனை வகுப்புகளைத் தவறவிடலாம்?", "acceptedAnswer": {"@type": "Answer", "text": "75% இலக்குடன் உங்கள் எண்களை மேலே உள்ளிடுங்கள். கால்குலேட்டர் m = floor(A ÷ 0.75 − H) பயன்படுத்துகிறது. 60 இல் 50 என்றால் இன்னும் 6 வகுப்புகளைத் தவறவிடலாம்."}}, {"@type": "Question", "name": "75% அடைய எத்தனை வகுப்புகளில் கலந்துகொள்ள வேண்டும்?", "acceptedAnswer": {"@type": "Answer", "text": "கால்குலேட்டர் n = ceil((0.75 × H − A) ÷ 0.25) பயன்படுத்துகிறது. 60 இல் 40 என்றால் அடுத்த 20 வகுப்புகளில் கலந்துகொள்ள வேண்டும்."}}, {"@type": "Question", "name": "75% தவிர வேறு இலக்கைப் பயன்படுத்தலாமா?", "acceptedAnswer": {"@type": "Answer", "text": "ஆம். உங்கள் நிறுவனம் கேட்கும் 60%, 80%, 85% என எந்த இலக்கையும் உள்ளிடலாம்."}}, {"@type": "Question", "name": "ஒவ்வொரு பாடத்தையும் தனியாகக் கண்காணிக்க வேண்டுமா?", "acceptedAnswer": {"@type": "Answer", "text": "பெரும்பாலும் ஆம். பல கல்லூரிகள் குறைந்தபட்சத்தை ஒவ்வொரு பாடத்துக்கும் பொருத்துகின்றன, எனவே சராசரி நன்றாக இருந்தாலும் ஒரு பலவீனமான பாடம் பிரச்சினையாகலாம்."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Attendly", "item": "https://attendly.appgenie.in/"}, {"@type": "ListItem", "position": 2, "name": "அட்டெண்டன்ஸ் கால்குலேட்டர்", "item": "https://attendly.appgenie.in/ta/attendance-calculator"}]}</script>
+  <script async src="/clarity.js"></script>
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="../" aria-label="Attendly"><img src="../assets/attendly_logo.webp" alt=""><span>Attendly</span></a><nav class="nav" aria-label="Primary navigation"><a href="../">முகப்பு</a><a href="../blog">வலைப்பதிவு</a><a href="../faq">FAQ</a><a href="../support">உதவி</a><a class="nav-cta" href="../download">ஆப்பைப் பெறுங்கள் <span aria-hidden="true">↗</span></a></nav></header>
+  <main>
+    <section class="page-hero">
+      <nav class="lang-switch" aria-label="Language"><a href="../attendance-calculator" hreflang="en-IN" lang="en-IN">English</a><a href="../hi/attendance-calculator" hreflang="hi-IN" lang="hi-IN">हिन्दी</a><a href="../ml/attendance-calculator" hreflang="ml-IN" lang="ml-IN">മലയാളം</a><a href="../ta/attendance-calculator" hreflang="ta-IN" lang="ta-IN" aria-current="true">தமிழ்</a><a href="../te/attendance-calculator" hreflang="te-IN" lang="te-IN">తెలుగు</a><a href="../kn/attendance-calculator" hreflang="kn-IN" lang="kn-IN">ಕನ್ನಡ</a><a href="../bn/attendance-calculator" hreflang="bn-IN" lang="bn-IN">বাংলা</a><a href="../ar/attendance-calculator" hreflang="ar" lang="ar">العربية</a></nav>
+      <p class="eyebrow">இலவச அட்டெண்டன்ஸ் கால்குலேட்டர்</p>
+      <h1>நான் <em>எத்தனை வகுப்புகளைத் தவறவிடலாம்?</em></h1>
+      <p>இதுவரை கலந்துகொண்ட வகுப்புகளையும் நடந்த மொத்த வகுப்புகளையும் உள்ளிடவும். உங்கள் வருகை சதவீதம், இன்னும் எத்தனை வகுப்புகளைத் தவறவிடலாம், அல்லது இலக்கை அடைய தொடர்ந்து எத்தனை வகுப்புகளில் கலந்துகொள்ள வேண்டும் என்று தெரியும்.</p>
+    </section>
+
+    <section class="calc" aria-label="அட்டெண்டன்ஸ் கால்குலேட்டர்">
+      <div class="calc-grid">
+        <label>கலந்துகொண்ட வகுப்புகள்<input id="attended" type="number" inputmode="numeric" min="0" value="54"></label>
+        <label>நடந்த வகுப்புகள்<input id="held" type="number" inputmode="numeric" min="0" value="64"></label>
+        <label>இலக்கு %<input id="target" type="number" inputmode="decimal" min="1" max="100" value="75"></label>
+      </div>
+      <div class="calc-result" aria-live="polite">
+        <div id="pct" class="calc-pct">–</div>
+        <div><p id="msg" class="calc-msg"></p><p id="sub" class="calc-sub"></p></div>
+      </div>
+    </section>
+
+    <section class="document">
+      <h2>வருகைக் கணக்கீடு எப்படி வேலை செய்கிறது</h2>
+      <p><strong>வருகை % = கலந்துகொண்ட வகுப்புகள் ÷ நடந்த வகுப்புகள் × 100.</strong> 60 வகுப்புகளில் 45 இல் கலந்துகொண்டால் உங்கள் வருகை 75%.</p><h3>தவறவிடக்கூடிய வகுப்புகள்</h3><p>இலக்குக்கு மேல் இருந்தால், இனி தவறவிடக்கூடிய வகுப்புகள் <strong>m = floor(A ÷ T − H)</strong>. இங்கு A கலந்துகொண்ட வகுப்புகள், H நடந்த வகுப்புகள், T தசமத்தில் இலக்கு (75%-க்கு 0.75). உதாரணம்: 60 இல் 50 → floor(50 ÷ 0.75 − 60) = 6 வகுப்புகள்.</p><h3>கலந்துகொள்ள வேண்டிய வகுப்புகள்</h3><p>இலக்குக்குக் கீழே இருந்தால், தொடர்ந்து <strong>n = ceil((T × H − A) ÷ (1 − T))</strong> வகுப்புகளில் கலந்துகொள்ளுங்கள். உதாரணம்: 60 இல் 40 → ceil((45 − 40) ÷ 0.25) = 20 வகுப்புகள்.</p>
+      <div class="callout">விதிகள் நிறுவனத்துக்கு நிறுவனம் மாறுபடும். சில இடங்களில் லேப், டுடோரியல், அனுமதிக்கப்பட்ட விடுப்பு வேறு விதமாகக் கணக்கிடப்படும். இதைத் திட்டமிடும் மதிப்பீடாகப் பயன்படுத்தி, உங்கள் படிப்பின் அதிகாரப்பூர்வ விதியை உறுதிசெய்யுங்கள்.</div>
+      <h2>உங்கள் கல்லூரிக்கான கால்குலேட்டர்கள்</h2>
+      <p>ஒவ்வொரு கல்லூரியின் அதிகாரப்பூர்வ விதிக்கும் முன்கூட்டியே அமைக்கப்பட்டவை, condonation வரம்புகள் விளக்கத்துடன்.</p>
+      <div class="college-links"><a href="srm-attendance-calculator">SRM</a><a href="vit-attendance-calculator">VIT</a><a href="../kl-university-attendance-calculator">KL University</a><a href="../lpu-attendance-calculator">LPU</a><a href="../jain-university-attendance-calculator">Jain University</a><a href="sastra-attendance-calculator">SASTRA</a></div>
+      <h2>அடிக்கடி கேட்கப்படும் கேள்விகள்</h2>
+      <details class="faq" open><summary>என் வருகை சதவீதத்தை எப்படிக் கணக்கிடுவது?</summary><p>கலந்துகொண்ட வகுப்புகளை நடந்த மொத்த வகுப்புகளால் வகுத்து 100 ஆல் பெருக்குங்கள். உதாரணமாக, 60 இல் 45 என்பது 75%.</p></details><details class="faq"><summary>75% வைத்துக்கொண்டு எத்தனை வகுப்புகளைத் தவறவிடலாம்?</summary><p>75% இலக்குடன் உங்கள் எண்களை மேலே உள்ளிடுங்கள். கால்குலேட்டர் m = floor(A ÷ 0.75 − H) பயன்படுத்துகிறது. 60 இல் 50 என்றால் இன்னும் 6 வகுப்புகளைத் தவறவிடலாம்.</p></details><details class="faq"><summary>75% அடைய எத்தனை வகுப்புகளில் கலந்துகொள்ள வேண்டும்?</summary><p>கால்குலேட்டர் n = ceil((0.75 × H − A) ÷ 0.25) பயன்படுத்துகிறது. 60 இல் 40 என்றால் அடுத்த 20 வகுப்புகளில் கலந்துகொள்ள வேண்டும்.</p></details><details class="faq"><summary>75% தவிர வேறு இலக்கைப் பயன்படுத்தலாமா?</summary><p>ஆம். உங்கள் நிறுவனம் கேட்கும் 60%, 80%, 85% என எந்த இலக்கையும் உள்ளிடலாம்.</p></details><details class="faq"><summary>ஒவ்வொரு பாடத்தையும் தனியாகக் கண்காணிக்க வேண்டுமா?</summary><p>பெரும்பாலும் ஆம். பல கல்லூரிகள் குறைந்தபட்சத்தை ஒவ்வொரு பாடத்துக்கும் பொருத்துகின்றன, எனவே சராசரி நன்றாக இருந்தாலும் ஒரு பலவீனமான பாடம் பிரச்சினையாகலாம்.</p></details>
+
+      <h2>ஒவ்வொரு பங்குக்கும் முன் கணக்குப் போடுவதை நிறுத்துங்கள்</h2>
+      <p>Attendly ஒவ்வொரு பாடத்தின் வருகையையும் பதிவு செய்கிறது, ஒவ்வொரு வகுப்புக்குப் பிறகும் உங்கள் சதவீதத்தைக் காட்டுகிறது, இன்னும் எத்தனை வகுப்புகளைத் தவறவிடலாம் என்றும் சொல்கிறது. <a href="../download">Attendly-ஐப் பதிவிறக்குங்கள்</a>.</p>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="footer-brand"><img src="../assets/attendly_logo.webp" alt=""><span>Attendly</span></div><div class="footer-links"><a href="../">முகப்பு</a><a href="../blog">வலைப்பதிவு</a><a href="../faq">FAQ</a><a href="../support">உதவி</a><a href="../privacy-policy">தனியுரிமை</a><a href="../terms">விதிமுறைகள்</a></div><div class="footer-links footer-more"><span>AppGenie:</span><a href="https://barbellfit.appgenie.in/">BarbellFit</a><a href="https://paypilot.appgenie.in/">PayPilot</a><a href="https://resume.appgenie.in/">ResumeAI</a><a href="https://appgenie.in/">AppGenie</a></div><div class="footer-copy">© <span data-year></span> Attendly</div></footer>
+  <script src="../script.js"></script>
+  <script>
+    (function () {
+      var T_ = {"invalid": "நடந்த வகுப்புகளை (0-க்கு மேல்) மற்றும் 1 முதல் 100 வரையிலான இலக்கை உள்ளிடவும்.", "over": "கலந்துகொண்ட வகுப்புகள் நடந்த வகுப்புகளை விட அதிகமாக இருக்க முடியாது.", "can_miss": "இன்னும் {m} வகுப்புகளைத் தவறவிட்டாலும் {t}% இல் இருப்பீர்கள்.", "exact": "நீங்கள் சரியாக இலக்கில் இருக்கிறீர்கள். அடுத்த வகுப்பைத் தவறவிட்டால் {t}%-க்குக் கீழே செல்வீர்கள்.", "after": "அதன் பிறகு, கலந்துகொள்ளும் ஒவ்வொரு வகுப்பும் கொஞ்சம் கூடுதல் இடம் தரும்.", "t100": "ஒரு வகுப்பு தவறிய பிறகு 100% இலக்கை மீட்க முடியாது.", "t100_sub": "உங்கள் நிறுவனத்தின் உண்மையான குறைந்தபட்சத்தை, உதாரணமாக 75%, முயற்சிக்கவும்.", "need": "{t}% அடைய அடுத்த {n} வகுப்புகளில் தொடர்ந்து கலந்துகொள்ளுங்கள்.", "takes": "அப்போது நீங்கள் {h} வகுப்புகளில் {a} இல் கலந்துகொண்டிருப்பீர்கள்."};
+      function f(s, o) { return s.replace(/\{(\w+)\}/g, function (_, k) { return o[k]; }); }
+      var $ = function (id) { return document.getElementById(id); };
+      function update() {
+        var A = parseFloat($('attended').value), H = parseFloat($('held').value), T = parseFloat($('target').value) / 100;
+        var pctEl = $('pct'), msg = $('msg'), sub = $('sub');
+        msg.className = 'calc-msg';
+        if (!(H > 0) || !(A >= 0) || !(T > 0 && T <= 1)) { pctEl.textContent = '–'; msg.textContent = T_.invalid; sub.textContent = ''; return; }
+        if (A > H) { pctEl.textContent = '–'; msg.className += ' calc-error'; msg.textContent = T_.over; sub.textContent = ''; return; }
+        var pct = A / H * 100, tPct = Math.round(T * 1000) / 10;
+        pctEl.textContent = (Math.round(pct * 10) / 10) + '%';
+        pctEl.className = 'calc-pct' + (pct + 1e-9 < T * 100 ? ' low' : '');
+        if (pct + 1e-9 >= T * 100) {
+          var m = Math.floor(A / T - H + 1e-9);
+          msg.textContent = m > 0 ? f(T_.can_miss, {m: m, t: tPct}) : f(T_.exact, {t: tPct});
+          sub.textContent = T_.after;
+        } else if (T >= 1) {
+          msg.textContent = T_.t100; sub.textContent = T_.t100_sub;
+        } else {
+          var n = Math.ceil((T * H - A) / (1 - T) - 1e-9);
+          msg.textContent = f(T_.need, {n: n, t: tPct});
+          sub.textContent = f(T_.takes, {a: A + n, h: H + n});
+        }
+      }
+      ['attended', 'held', 'target'].forEach(function (id) { $(id).addEventListener('input', update); });
+      update();
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ta-IN" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SRM அட்டெண்டன்ஸ் கால்குலேட்டர்: 75% விதி, எத்தனை வகுப்புகளைத் தவறவிடலாம்</title>
+  <meta name="description" content="இலவச SRM அட்டெண்டன்ஸ் கால்குலேட்டர். SRM-இன் 75% விதியுடன் உங்கள் சதவீதத்தை ஒப்பிட்டு, எத்தனை வகுப்புகளைத் தவறவிடலாம் என்று பாருங்கள்.">
+  <link rel="canonical" href="https://attendly.appgenie.in/ta/srm-attendance-calculator">
+  <link rel="alternate" hreflang="en-IN" href="https://attendly.appgenie.in/srm-attendance-calculator">
+  <link rel="alternate" hreflang="hi-IN" href="https://attendly.appgenie.in/hi/srm-attendance-calculator">
+  <link rel="alternate" hreflang="ml-IN" href="https://attendly.appgenie.in/ml/srm-attendance-calculator">
+  <link rel="alternate" hreflang="ta-IN" href="https://attendly.appgenie.in/ta/srm-attendance-calculator">
+  <link rel="alternate" hreflang="te-IN" href="https://attendly.appgenie.in/te/srm-attendance-calculator">
+  <link rel="alternate" hreflang="x-default" href="https://attendly.appgenie.in/srm-attendance-calculator">
+  <link rel="icon" type="image/png" href="../assets/attendly-logo-transparent.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ta_IN">
+  <meta property="og:title" content="SRM அட்டெண்டன்ஸ் கால்குலேட்டர்: 75% விதி, எத்தனை வகுப்புகளைத் தவறவிடலாம்">
+  <meta property="og:description" content="இலவச SRM அட்டெண்டன்ஸ் கால்குலேட்டர். SRM-இன் 75% விதியுடன் உங்கள் சதவீதத்தை ஒப்பிட்டு, எத்தனை வகுப்புகளைத் தவறவிடலாம் என்று பாருங்கள்.">
+  <meta property="og:url" content="https://attendly.appgenie.in/ta/srm-attendance-calculator">
+  <meta property="og:site_name" content="Attendly">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css"><style>:root{--script-font:'Noto Sans Tamil'}
+    .calc{width:min(calc(100% - 48px),920px);margin:0 auto 60px;padding:clamp(24px,5vw,48px);border:1px solid var(--rule);border-radius:24px;background:var(--white);box-shadow:var(--shadow)}
+    .calc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+    .calc label{display:block;color:var(--muted);font-size:12px;font-weight:500}
+    .calc input{width:100%;margin-top:8px;padding:14px 16px;border:1px solid var(--rule);border-radius:14px;background:var(--paper);color:var(--ink);font:600 20px 'Lexend',system-ui,sans-serif}
+    .calc input:focus{outline:3px solid #c9c7ff;border-color:var(--blue)}
+    .calc-result{margin-top:26px;display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;padding:24px;border-radius:18px;background:var(--lilac)}
+    .calc-pct{font-family:'Fraunces',Georgia,serif;font-size:clamp(52px,9vw,78px);font-weight:600;line-height:1;letter-spacing:-.06em;color:var(--blue)}
+    .calc-pct.low{color:#e06f58}
+    .calc-msg{margin:0;font-size:16px;font-weight:500}
+    .calc-sub{margin:6px 0 0;color:var(--muted);font-size:13px}
+    .calc-error{color:#c0392b}
+    @media(max-width:640px){.calc-grid{grid-template-columns:1fr}.calc-result{grid-template-columns:1fr;gap:10px}.calc{width:min(calc(100% - 32px),920px)}}
+
+    .bands{width:100%;border-collapse:collapse;margin:14px 0 8px;font-size:15px}
+    .bands th,.bands td{padding:12px 14px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+    .bands th{font-weight:600;white-space:nowrap}
+    .college-links{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+    .college-links a{padding:8px 14px;border:1px solid var(--rule);border-radius:999px;text-decoration:none}</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "SRM அட்டெண்டன்ஸ் கால்குலேட்டர்", "url": "https://attendly.appgenie.in/ta/srm-attendance-calculator", "inLanguage": "ta-IN", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "இலவச SRM அட்டெண்டன்ஸ் கால்குலேட்டர். SRM-இன் 75% விதியுடன் உங்கள் சதவீதத்தை ஒப்பிட்டு, எத்தனை வகுப்புகளைத் தவறவிடலாம் என்று பாருங்கள்.", "publisher": {"@type": "Organization", "name": "AppGenie", "url": "https://appgenie.in/", "sameAs": ["https://www.instagram.com/appgenie.in/", "https://www.linkedin.com/company/147061982/"]}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ta-IN", "mainEntity": [{"@type": "Question", "name": "SRM-இல் லேப் தனியாகக் கணக்கிடப்படுமா?", "acceptedAnswer": {"@type": "Answer", "text": "ஆம். 75% விதி தியரி, நான்-தியரி என ஒவ்வொரு பாடத்துக்கும் பொருந்தும், எனவே லேப் அதன் சொந்த அமர்வுகளால் மதிப்பிடப்படுகிறது."}}, {"@type": "Question", "name": "SRM இறுதித் தேர்வுக்கு வருகை மட்டுமே நிபந்தனையா?", "acceptedAnswer": {"@type": "Answer", "text": "இல்லை. 75% வருகையுடன் ஒவ்வொரு பாடத்திலும் 50% இன்டர்னல் மதிப்பெண்ணையும் SRM-இன் தேர்வு FAQ குறிப்பிடுகிறது."}}, {"@type": "Question", "name": "SRM-இல் 75%-க்குக் கீழே போனால் என்ன ஆகும்?", "acceptedAnswer": {"@type": "Answer", "text": "அந்தப் பாடத்தின் இறுதித் தேர்வை எழுத முடியாது. குறையை நிரப்ப ஈடுசெய் படிப்பு அல்லது மறுபதிவுக்கு விதிமுறைகள் வழிநடத்துகின்றன."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Attendly", "item": "https://attendly.appgenie.in/"}, {"@type": "ListItem", "position": 2, "name": "அட்டெண்டன்ஸ் கால்குலேட்டர்", "item": "https://attendly.appgenie.in/ta/attendance-calculator"}, {"@type": "ListItem", "position": 3, "name": "SRM", "item": "https://attendly.appgenie.in/ta/srm-attendance-calculator"}]}</script>
+  <script async src="/clarity.js"></script>
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="../" aria-label="Attendly"><img src="../assets/attendly_logo.webp" alt=""><span>Attendly</span></a><nav class="nav" aria-label="Primary navigation"><a href="../">முகப்பு</a><a href="../blog">வலைப்பதிவு</a><a href="../faq">FAQ</a><a href="../support">உதவி</a><a class="nav-cta" href="../download">ஆப்பைப் பெறுங்கள் <span aria-hidden="true">↗</span></a></nav></header>
+  <main>
+    <section class="page-hero">
+      <nav class="lang-switch" aria-label="Language"><a href="../srm-attendance-calculator" hreflang="en-IN" lang="en-IN">English</a><a href="../hi/srm-attendance-calculator" hreflang="hi-IN" lang="hi-IN">हिन्दी</a><a href="../ml/srm-attendance-calculator" hreflang="ml-IN" lang="ml-IN">മലയാളം</a><a href="../ta/srm-attendance-calculator" hreflang="ta-IN" lang="ta-IN" aria-current="true">தமிழ்</a><a href="../te/srm-attendance-calculator" hreflang="te-IN" lang="te-IN">తెలుగు</a></nav>
+      <p class="eyebrow"><a href="attendance-calculator">அட்டெண்டன்ஸ் கால்குலேட்டர்</a> · SRM</p>
+      <h1>SRM அட்டெண்டன்ஸ் கால்குலேட்டர்</h1>
+      <p>SRM-இன் 75% விதிக்கு அமைக்கப்பட்டது. கலந்துகொண்ட வகுப்புகளையும் இதுவரை நடந்த வகுப்புகளையும் உள்ளிட்டு உங்கள் சதவீதம், இன்னும் தவறவிடக்கூடிய வகுப்புகள், அல்லது தொடர்ந்து கலந்துகொள்ள வேண்டிய வகுப்புகளைப் பாருங்கள்.</p>
+    </section>
+
+    <section class="calc" aria-label="SRM அட்டெண்டன்ஸ் கால்குலேட்டர்">
+      <div class="calc-grid">
+        <label>கலந்துகொண்ட வகுப்புகள்<input id="attended" type="number" inputmode="numeric" min="0" value="54"></label>
+        <label>நடந்த வகுப்புகள்<input id="held" type="number" inputmode="numeric" min="0" value="64"></label>
+        <label>இலக்கு %<input id="target" type="number" inputmode="decimal" min="1" max="100" value="75"></label>
+      </div>
+      <div class="calc-result" aria-live="polite">
+        <div id="pct" class="calc-pct">–</div>
+        <div><p id="msg" class="calc-msg"></p><p id="sub" class="calc-sub"></p></div>
+      </div>
+    </section>
+
+    <section class="document">
+      <h2>SRM வருகை விதி</h2>
+      <p>செமஸ்டர் இறுதித் தேர்வு எழுத SRM-இல் தியரி, நான்-தியரி இரண்டிலும் <strong>ஒவ்வொரு பாடத்திலும் 75% வருகை</strong> தேவை. ஒவ்வொரு பாடத்திலும் 50% இன்டர்னல் மதிப்பெண்ணை இரண்டாவது நிபந்தனையாக SRM-இன் தேர்வு FAQ குறிப்பிடுகிறது.</p>
+      <table class="bands"><thead><tr><th>உங்கள் வருகைப் பதிவு</th><th>என்ன நடக்கும்</th></tr></thead><tbody><tr><th>75% அல்லது அதற்கு மேல்</th><td>செமஸ்டர் இறுதித் தேர்வுக்குத் தகுதி (இன்டர்னலும் தேறினால்).</td></tr><tr><th>75%-க்குக் கீழ்</th><td>அந்தப் பாடத்தின் இறுதித் தேர்வை எழுத அனுமதி இல்லை. குறையை நிரப்ப ஈடுசெய் படிப்பு அல்லது மறுபதிவை விதிமுறைகள் பரிந்துரைக்கின்றன.</td></tr></tbody></table>
+      <p class="calc-sub">ஆதாரம்: <a href="https://apply.srmuniversity.ac.in/faq" rel="nofollow noopener" target="_blank">SRM exam FAQ</a> · <a href="https://webstor.srmist.edu.in/web_assets/srm_mainsite/files/2018/btech-regulations-2015.pdf" rel="nofollow noopener" target="_blank">SRMIST B.Tech regulations</a>. பேட்ச் மற்றும் படிப்புக்கு ஏற்ப விதிகள் மாறலாம். உங்கள் துறையின் சமீபத்திய சுற்றறிக்கையே இறுதியானது.</p>
+      <h2>SRM மாணவர்களுக்கான குறிப்புகள்</h2>
+      <ul><li>75% ஒவ்வொரு பாடத்துக்கும் பொருந்தும், எனவே சராசரி மட்டுமல்ல, SRM போர்ட்டலில் ஒவ்வொரு படிப்பையும் பாருங்கள்.</li><li>லேப் மற்றும் நான்-தியரி படிப்புகளும் கணக்கில் வரும். லேபில் அமர்வுகள் குறைவு என்பதால் ஒரு லேப் தவறுவது அதிகம் பாதிக்கும்.</li><li>வளாகங்கள் (Kattankulathur, Ramapuram, Vadapalani, NCR, AP, Sonepat) தனி சுற்றறிக்கைகள் வெளியிடுகின்றன. உங்கள் வளாகம் வேறுபட்டால் துறையிடம் உறுதிசெய்யுங்கள்.</li></ul>
+      <h2>SRM-இல் எத்தனை வகுப்புகளைத் தவறவிடலாம்?</h2>
+      <p>SRM தியரி, லேப் இரண்டுக்கும் ஒவ்வொரு பாடத்திலும் 75%-ஐப் பொருத்துகிறது. லேப்களில் அமர்வுகள் மிகக் குறைவு என்பதால் ஒவ்வொரு விடுப்புக்கும் விலை அதிகம்.</p>
+      <table class="bands"><thead><tr><th>படிப்பு வகை (உதாரணம்)</th><th>செமஸ்டரில் அமர்வுகள்</th><th>75% இல் அதிகபட்ச விடுப்புகள்</th></tr></thead><tbody><tr><th>தியரி படிப்பு</th><td>60</td><td>15</td></tr><tr><th>தியரி படிப்பு</th><td>45</td><td>11</td></tr><tr><th>லேப் படிப்பு</th><td>15</td><td>3</td></tr><tr><th>லேப் படிப்பு</th><td>12</td><td>3</td></tr></tbody></table>
+      <p class="calc-sub">அமர்வுகளின் எண்ணிக்கை படிப்புக்கு ஏற்ப மாறும்; உங்களுடையதை SRM போர்ட்டலில் பாருங்கள்.</p>
+      <h2>ஒன்றல்ல, இரண்டு நிபந்தனைகள்</h2><p>செமஸ்டர் இறுதித் தேர்வுக்கு 75% வருகையும் ஒவ்வொரு பாடத்திலும் 50% இன்டர்னலும் தனித்தனி நிபந்தனைகள் என SRM-இன் தேர்வு FAQ கூறுகிறது. வருகையை மட்டும் தாண்டுவது போதாது; நல்ல இன்டர்னல் மதிப்பெண் வருகைக் குறையை ஈடுசெய்யாது.</p>
+      <h2>ஒரு உதாரணம்</h2>
+      <p>12 அமர்வு கொண்ட லேபில் 3 அமர்வுகளைத் தவறவிட்டால் நீங்கள் சரியாக 75%; நான்காவது 66.7%-க்கும் அந்த லேப் தேர்வுக்கு வெளியேயும் கொண்டு செல்லும். 60 மணி நேர தியரி படிப்பில் அதே மூன்று விடுப்புகள் உங்களை 95%-இல் வைக்கும்.</p>
+      <h2>SRM வருகை FAQ</h2>
+      <details class="faq" open><summary>SRM-இல் லேப் தனியாகக் கணக்கிடப்படுமா?</summary><p>ஆம். 75% விதி தியரி, நான்-தியரி என ஒவ்வொரு பாடத்துக்கும் பொருந்தும், எனவே லேப் அதன் சொந்த அமர்வுகளால் மதிப்பிடப்படுகிறது.</p></details><details class="faq"><summary>SRM இறுதித் தேர்வுக்கு வருகை மட்டுமே நிபந்தனையா?</summary><p>இல்லை. 75% வருகையுடன் ஒவ்வொரு பாடத்திலும் 50% இன்டர்னல் மதிப்பெண்ணையும் SRM-இன் தேர்வு FAQ குறிப்பிடுகிறது.</p></details><details class="faq"><summary>SRM-இல் 75%-க்குக் கீழே போனால் என்ன ஆகும்?</summary><p>அந்தப் பாடத்தின் இறுதித் தேர்வை எழுத முடியாது. குறையை நிரப்ப ஈடுசெய் படிப்பு அல்லது மறுபதிவுக்கு விதிமுறைகள் வழிநடத்துகின்றன.</p></details>
+      <h2>பிற கல்லூரி கால்குலேட்டர்கள்</h2>
+      <div class="college-links"><a href="vit-attendance-calculator">VIT</a><a href="../kl-university-attendance-calculator">KL University</a><a href="../lpu-attendance-calculator">LPU</a><a href="../jain-university-attendance-calculator">Jain University</a><a href="sastra-attendance-calculator">SASTRA</a><a href="attendance-calculator">எந்தக் கல்லூரிக்கும்</a></div>
+
+      <h2>ஒவ்வொரு பங்குக்கும் முன் கணக்குப் போடுவதை நிறுத்துங்கள்</h2>
+      <p>Attendly ஒவ்வொரு பாடத்தின் வருகையையும் பதிவு செய்கிறது, ஒவ்வொரு வகுப்புக்குப் பிறகும் உங்கள் சதவீதத்தைக் காட்டுகிறது, இன்னும் எத்தனை வகுப்புகளைத் தவறவிடலாம் என்றும் சொல்கிறது. <a href="../download">Attendly-ஐப் பதிவிறக்குங்கள்</a>.</p>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="footer-brand"><img src="../assets/attendly_logo.webp" alt=""><span>Attendly</span></div><div class="footer-links"><a href="../">முகப்பு</a><a href="../blog">வலைப்பதிவு</a><a href="../faq">FAQ</a><a href="../support">உதவி</a><a href="../privacy-policy">தனியுரிமை</a><a href="../terms">விதிமுறைகள்</a></div><div class="footer-links footer-more"><span>AppGenie:</span><a href="https://barbellfit.appgenie.in/">BarbellFit</a><a href="https://paypilot.appgenie.in/">PayPilot</a><a href="https://resume.appgenie.in/">ResumeAI</a><a href="https://appgenie.in/">AppGenie</a></div><div class="footer-copy">© <span data-year></span> Attendly</div></footer>
+  <script src="../script.js"></script>
+  <script>
+    (function () {
+      var T_ = {"invalid": "நடந்த வகுப்புகளை (0-க்கு மேல்) மற்றும் 1 முதல் 100 வரையிலான இலக்கை உள்ளிடவும்.", "over": "கலந்துகொண்ட வகுப்புகள் நடந்த வகுப்புகளை விட அதிகமாக இருக்க முடியாது.", "can_miss": "இன்னும் {m} வகுப்புகளைத் தவறவிட்டாலும் {t}% இல் இருப்பீர்கள்.", "exact": "நீங்கள் சரியாக இலக்கில் இருக்கிறீர்கள். அடுத்த வகுப்பைத் தவறவிட்டால் {t}%-க்குக் கீழே செல்வீர்கள்.", "after": "அதன் பிறகு, கலந்துகொள்ளும் ஒவ்வொரு வகுப்பும் கொஞ்சம் கூடுதல் இடம் தரும்.", "t100": "ஒரு வகுப்பு தவறிய பிறகு 100% இலக்கை மீட்க முடியாது.", "t100_sub": "உங்கள் நிறுவனத்தின் உண்மையான குறைந்தபட்சத்தை, உதாரணமாக 75%, முயற்சிக்கவும்.", "need": "{t}% அடைய அடுத்த {n} வகுப்புகளில் தொடர்ந்து கலந்துகொள்ளுங்கள்.", "takes": "அப்போது நீங்கள் {h} வகுப்புகளில் {a} இல் கலந்துகொண்டிருப்பீர்கள்."};
+      function f(s, o) { return s.replace(/\{(\w+)\}/g, function (_, k) { return o[k]; }); }
+      var $ = function (id) { return document.getElementById(id); };
+      function update() {
+        var A = parseFloat($('attended').value), H = parseFloat($('held').value), T = parseFloat($('target').value) / 100;
+        var pctEl = $('pct'), msg = $('msg'), sub = $('sub');
+        msg.className = 'calc-msg';
+        if (!(H > 0) || !(A >= 0) || !(T > 0 && T <= 1)) { pctEl.textContent = '–'; msg.textContent = T_.invalid; sub.textContent = ''; return; }
+        if (A > H) { pctEl.textContent = '–'; msg.className += ' calc-error'; msg.textContent = T_.over; sub.textContent = ''; return; }
+        var pct = A / H * 100, tPct = Math.round(T * 1000) / 10;
+        pctEl.textContent = (Math.round(pct * 10) / 10) + '%';
+        pctEl.className = 'calc-pct' + (pct + 1e-9 < T * 100 ? ' low' : '');
+        if (pct + 1e-9 >= T * 100) {
+          var m = Math.floor(A / T - H + 1e-9);
+          msg.textContent = m > 0 ? f(T_.can_miss, {m: m, t: tPct}) : f(T_.exact, {t: tPct});
+          sub.textContent = T_.after;
+        } else if (T >= 1) {
+          msg.textContent = T_.t100; sub.textContent = T_.t100_sub;
+        } else {
+          var n = Math.ceil((T * H - A) / (1 - T) - 1e-9);
+          msg.textContent = f(T_.need, {n: n, t: tPct});
+          sub.textContent = f(T_.takes, {a: A + n, h: H + n});
+        }
+      }
+      ['attended', 'held', 'target'].forEach(function (id) { $(id).addEventListener('input', update); });
+      update();
+    })();
+  </script>
+</body>
+</html>

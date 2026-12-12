@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="te-IN" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SRM అటెండెన్స్ కాలిక్యులేటర్: 75% నియమం, ఎన్ని క్లాసులు మానేయవచ్చు</title>
+  <meta name="description" content="ఉచిత SRM అటెండెన్స్ కాలిక్యులేటర్. SRM 75% నియమంతో మీ శాతాన్ని పోల్చి, ఎన్ని క్లాసులు మానేయవచ్చో లేదా హాజరవ్వాలో తెలుసుకోండి.">
+  <link rel="canonical" href="https://attendly.appgenie.in/te/srm-attendance-calculator">
+  <link rel="alternate" hreflang="en-IN" href="https://attendly.appgenie.in/srm-attendance-calculator">
+  <link rel="alternate" hreflang="hi-IN" href="https://attendly.appgenie.in/hi/srm-attendance-calculator">
+  <link rel="alternate" hreflang="ml-IN" href="https://attendly.appgenie.in/ml/srm-attendance-calculator">
+  <link rel="alternate" hreflang="ta-IN" href="https://attendly.appgenie.in/ta/srm-attendance-calculator">
+  <link rel="alternate" hreflang="te-IN" href="https://attendly.appgenie.in/te/srm-attendance-calculator">
+  <link rel="alternate" hreflang="x-default" href="https://attendly.appgenie.in/srm-attendance-calculator">
+  <link rel="icon" type="image/png" href="../assets/attendly-logo-transparent.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="te_IN">
+  <meta property="og:title" content="SRM అటెండెన్స్ కాలిక్యులేటర్: 75% నియమం, ఎన్ని క్లాసులు మానేయవచ్చు">
+  <meta property="og:description" content="ఉచిత SRM అటెండెన్స్ కాలిక్యులేటర్. SRM 75% నియమంతో మీ శాతాన్ని పోల్చి, ఎన్ని క్లాసులు మానేయవచ్చో లేదా హాజరవ్వాలో తెలుసుకోండి.">
+  <meta property="og:url" content="https://attendly.appgenie.in/te/srm-attendance-calculator">
+  <meta property="og:site_name" content="Attendly">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css"><style>:root{--script-font:'Noto Sans Telugu'}
+    .calc{width:min(calc(100% - 48px),920px);margin:0 auto 60px;padding:clamp(24px,5vw,48px);border:1px solid var(--rule);border-radius:24px;background:var(--white);box-shadow:var(--shadow)}
+    .calc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+    .calc label{display:block;color:var(--muted);font-size:12px;font-weight:500}
+    .calc input{width:100%;margin-top:8px;padding:14px 16px;border:1px solid var(--rule);border-radius:14px;background:var(--paper);color:var(--ink);font:600 20px 'Lexend',system-ui,sans-serif}
+    .calc input:focus{outline:3px solid #c9c7ff;border-color:var(--blue)}
+    .calc-result{margin-top:26px;display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;padding:24px;border-radius:18px;background:var(--lilac)}
+    .calc-pct{font-family:'Fraunces',Georgia,serif;font-size:clamp(52px,9vw,78px);font-weight:600;line-height:1;letter-spacing:-.06em;color:var(--blue)}
+    .calc-pct.low{color:#e06f58}
+    .calc-msg{margin:0;font-size:16px;font-weight:500}
+    .calc-sub{margin:6px 0 0;color:var(--muted);font-size:13px}
+    .calc-error{color:#c0392b}
+    @media(max-width:640px){.calc-grid{grid-template-columns:1fr}.calc-result{grid-template-columns:1fr;gap:10px}.calc{width:min(calc(100% - 32px),920px)}}
+
+    .bands{width:100%;border-collapse:collapse;margin:14px 0 8px;font-size:15px}
+    .bands th,.bands td{padding:12px 14px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+    .bands th{font-weight:600;white-space:nowrap}
+    .college-links{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+    .college-links a{padding:8px 14px;border:1px solid var(--rule);border-radius:999px;text-decoration:none}</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "SRM అటెండెన్స్ కాలిక్యులేటర్", "url": "https://attendly.appgenie.in/te/srm-attendance-calculator", "inLanguage": "te-IN", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "ఉచిత SRM అటెండెన్స్ కాలిక్యులేటర్. SRM 75% నియమంతో మీ శాతాన్ని పోల్చి, ఎన్ని క్లాసులు మానేయవచ్చో లేదా హాజరవ్వాలో తెలుసుకోండి.", "publisher": {"@type": "Organization", "name": "AppGenie", "url": "https://appgenie.in/", "sameAs": ["https://www.instagram.com/appgenie.in/", "https://www.linkedin.com/company/147061982/"]}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "te-IN", "mainEntity": [{"@type": "Question", "name": "SRM లో ల్యాబ్ విడిగా లెక్కిస్తారా?", "acceptedAnswer": {"@type": "Answer", "text": "అవును. 75% నియమం థియరీ, నాన్-థియరీ ప్రతి సబ్జెక్టుకు వర్తిస్తుంది, కాబట్టి ల్యాబ్‌ను దాని సొంత సెషన్లతో అంచనా వేస్తారు."}}, {"@type": "Question", "name": "SRM చివరి పరీక్షకు హాజరు ఒక్కటే షరతా?", "acceptedAnswer": {"@type": "Answer", "text": "కాదు. 75% హాజరుతో పాటు ప్రతి సబ్జెక్టులో 50% ఇంటర్నల్ స్కోర్‌ను కూడా SRM ఎగ్జామ్ FAQ పేర్కొంటుంది."}}, {"@type": "Question", "name": "SRM లో 75% కంటే తక్కువకు పడితే ఏమవుతుంది?", "acceptedAnswer": {"@type": "Answer", "text": "ఆ సబ్జెక్టు చివరి పరీక్ష రాయలేరు. లోటు తీర్చడానికి కాంపెన్సేటరీ కోర్సు లేదా రీ-రిజిస్ట్రేషన్ వైపు రెగ్యులేషన్స్ నడిపిస్తాయి."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Attendly", "item": "https://attendly.appgenie.in/"}, {"@type": "ListItem", "position": 2, "name": "అటెండెన్స్ కాలిక్యులేటర్", "item": "https://attendly.appgenie.in/te/attendance-calculator"}, {"@type": "ListItem", "position": 3, "name": "SRM", "item": "https://attendly.appgenie.in/te/srm-attendance-calculator"}]}</script>
+  <script async src="/clarity.js"></script>
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="../" aria-label="Attendly"><img src="../assets/attendly_logo.webp" alt=""><span>Attendly</span></a><nav class="nav" aria-label="Primary navigation"><a href="../">హోమ్</a><a href="../blog">బ్లాగ్</a><a href="../faq">FAQ</a><a href="../support">సహాయం</a><a class="nav-cta" href="../download">యాప్ పొందండి <span aria-hidden="true">↗</span></a></nav></header>
+  <main>
+    <section class="page-hero">
+      <nav class="lang-switch" aria-label="Language"><a href="../srm-attendance-calculator" hreflang="en-IN" lang="en-IN">English</a><a href="../hi/srm-attendance-calculator" hreflang="hi-IN" lang="hi-IN">हिन्दी</a><a href="../ml/srm-attendance-calculator" hreflang="ml-IN" lang="ml-IN">മലയാളം</a><a href="../ta/srm-attendance-calculator" hreflang="ta-IN" lang="ta-IN">தமிழ்</a><a href="../te/srm-attendance-calculator" hreflang="te-IN" lang="te-IN" aria-current="true">తెలుగు</a></nav>
+      <p class="eyebrow"><a href="attendance-calculator">అటెండెన్స్ కాలిక్యులేటర్</a> · SRM</p>
+      <h1>SRM అటెండెన్స్ కాలిక్యులేటర్</h1>
+      <p>SRM 75% నియమానికి సెట్ చేశాం. హాజరైన క్లాసులు, ఇప్పటివరకు జరిగిన క్లాసులు నమోదు చేసి మీ శాతం, ఇంకా మానేయగలిగే క్లాసులు, లేదా వరుసగా హాజరవ్వాల్సిన క్లాసులు చూడండి.</p>
+    </section>
+
+    <section class="calc" aria-label="SRM అటెండెన్స్ కాలిక్యులేటర్">
+      <div class="calc-grid">
+        <label>హాజరైన క్లాసులు<input id="attended" type="number" inputmode="numeric" min="0" value="54"></label>
+        <label>జరిగిన క్లాసులు<input id="held" type="number" inputmode="numeric" min="0" value="64"></label>
+        <label>లక్ష్యం %<input id="target" type="number" inputmode="decimal" min="1" max="100" value="75"></label>
+      </div>
+      <div class="calc-result" aria-live="polite">
+        <div id="pct" class="calc-pct">–</div>
+        <div><p id="msg" class="calc-msg"></p><p id="sub" class="calc-sub"></p></div>
+      </div>
+    </section>
+
+    <section class="document">
+      <h2>SRM హాజరు నియమం</h2>
+      <p>సెమిస్టర్ చివరి పరీక్ష రాయడానికి SRM లో థియరీ, నాన్-థియరీ రెండింటిలో <strong>ప్రతి సబ్జెక్టులో 75% హాజరు</strong> అవసరం. ప్రతి సబ్జెక్టులో 50% ఇంటర్నల్ స్కోర్‌ను రెండవ షరతుగా SRM ఎగ్జామ్ FAQ పేర్కొంటుంది.</p>
+      <table class="bands"><thead><tr><th>మీ హాజరు</th><th>ఏమి జరుగుతుంది</th></tr></thead><tbody><tr><th>75% లేదా ఎక్కువ</th><td>సెమిస్టర్ చివరి పరీక్షకు అర్హులు (ఇంటర్నల్స్ కూడా పాసైతే).</td></tr><tr><th>75% కంటే తక్కువ</th><td>ఆ సబ్జెక్టు చివరి పరీక్ష రాయనివ్వరు. లోటు తీర్చడానికి కాంపెన్సేటరీ కోర్సు లేదా రీ-రిజిస్ట్రేషన్‌ను రెగ్యులేషన్స్ సూచిస్తాయి.</td></tr></tbody></table>
+      <p class="calc-sub">మూలం: <a href="https://apply.srmuniversity.ac.in/faq" rel="nofollow noopener" target="_blank">SRM exam FAQ</a> · <a href="https://webstor.srmist.edu.in/web_assets/srm_mainsite/files/2018/btech-regulations-2015.pdf" rel="nofollow noopener" target="_blank">SRMIST B.Tech regulations</a>. బ్యాచ్, ప్రోగ్రామ్‌ను బట్టి నియమాలు మారవచ్చు. మీ డిపార్ట్‌మెంట్ తాజా సర్క్యులర్ అంతిమం.</p>
+      <h2>SRM విద్యార్థులకు సూచనలు</h2>
+      <ul><li>75% ప్రతి సబ్జెక్టుకు వర్తిస్తుంది, కాబట్టి సగటు మాత్రమే కాదు, SRM పోర్టల్‌లో ప్రతి కోర్సు చూడండి.</li><li>ల్యాబ్, నాన్-థియరీ కోర్సులు కూడా లెక్కలోకి వస్తాయి. ల్యాబ్‌లో సెషన్లు తక్కువ కాబట్టి ఒక ల్యాబ్ మానేయడం ఎక్కువ దెబ్బ.</li><li>క్యాంపస్‌లు (Kattankulathur, Ramapuram, Vadapalani, NCR, AP, Sonepat) సొంత సర్క్యులర్లు విడుదల చేస్తాయి. మీ క్యాంపస్ వేరుగా ఉంటే డిపార్ట్‌మెంట్‌తో నిర్ధారించుకోండి.</li></ul>
+      <h2>SRM లో ఎన్ని క్లాసులు మానేయవచ్చు?</h2>
+      <p>SRM థియరీ, ల్యాబ్ రెండింటికీ ప్రతి సబ్జెక్టులో 75% వర్తింపజేస్తుంది. ల్యాబ్‌లలో సెషన్లు చాలా తక్కువ కాబట్టి ప్రతి సెలవుకూ ధర ఎక్కువ.</p>
+      <table class="bands"><thead><tr><th>కోర్సు రకం (ఉదాహరణ)</th><th>సెమిస్టర్‌లో సెషన్లు</th><th>75% వద్ద గరిష్ట సెలవులు</th></tr></thead><tbody><tr><th>థియరీ కోర్సు</th><td>60</td><td>15</td></tr><tr><th>థియరీ కోర్సు</th><td>45</td><td>11</td></tr><tr><th>ల్యాబ్ కోర్సు</th><td>15</td><td>3</td></tr><tr><th>ల్యాబ్ కోర్సు</th><td>12</td><td>3</td></tr></tbody></table>
+      <p class="calc-sub">సెషన్ల సంఖ్య కోర్సును బట్టి మారుతుంది; మీది SRM పోర్టల్‌లో చూడండి.</p>
+      <h2>ఒకటి కాదు, రెండు షరతులు</h2><p>సెమిస్టర్ చివరి పరీక్షకు 75% హాజరు, ప్రతి సబ్జెక్టులో 50% ఇంటర్నల్ వేర్వేరు షరతులని SRM ఎగ్జామ్ FAQ చెబుతుంది. హాజరు మాత్రమే దాటితే సరిపోదు; మంచి ఇంటర్నల్ మార్కులు హాజరు లోటును తీర్చవు.</p>
+      <h2>ఒక ఉదాహరణ</h2>
+      <p>12 సెషన్ల ల్యాబ్‌లో 3 సెషన్లు మానేస్తే మీరు సరిగ్గా 75% లో ఉంటారు; నాలుగోది 66.7% కి, ఆ ల్యాబ్ పరీక్ష బయటికి తీసుకెళ్తుంది. 60 గంటల థియరీ కోర్సులో అవే మూడు సెలవులు మిమ్మల్ని 95% లో ఉంచుతాయి.</p>
+      <h2>SRM హాజరు FAQ</h2>
+      <details class="faq" open><summary>SRM లో ల్యాబ్ విడిగా లెక్కిస్తారా?</summary><p>అవును. 75% నియమం థియరీ, నాన్-థియరీ ప్రతి సబ్జెక్టుకు వర్తిస్తుంది, కాబట్టి ల్యాబ్‌ను దాని సొంత సెషన్లతో అంచనా వేస్తారు.</p></details><details class="faq"><summary>SRM చివరి పరీక్షకు హాజరు ఒక్కటే షరతా?</summary><p>కాదు. 75% హాజరుతో పాటు ప్రతి సబ్జెక్టులో 50% ఇంటర్నల్ స్కోర్‌ను కూడా SRM ఎగ్జామ్ FAQ పేర్కొంటుంది.</p></details><details class="faq"><summary>SRM లో 75% కంటే తక్కువకు పడితే ఏమవుతుంది?</summary><p>ఆ సబ్జెక్టు చివరి పరీక్ష రాయలేరు. లోటు తీర్చడానికి కాంపెన్సేటరీ కోర్సు లేదా రీ-రిజిస్ట్రేషన్ వైపు రెగ్యులేషన్స్ నడిపిస్తాయి.</p></details>
+      <h2>ఇతర కాలేజీ కాలిక్యులేటర్లు</h2>
+      <div class="college-links"><a href="vit-attendance-calculator">VIT</a><a href="kl-university-attendance-calculator">KL University</a><a href="../lpu-attendance-calculator">LPU</a><a href="../jain-university-attendance-calculator">Jain University</a><a href="../sastra-attendance-calculator">SASTRA</a><a href="attendance-calculator">ఏ కాలేజీకైనా</a></div>
+
+      <h2>ప్రతి బంక్‌కి ముందు లెక్కలు వేయడం ఆపండి</h2>
+      <p>Attendly ప్రతి సబ్జెక్టు హాజరును నమోదు చేస్తుంది, ప్రతి క్లాస్ తర్వాత మీ శాతం చూపిస్తుంది, ఇంకా ఎన్ని క్లాసులు మానేయవచ్చో చెబుతుంది. <a href="../download">Attendly డౌన్‌లోడ్ చేయండి</a>.</p>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="footer-brand"><img src="../assets/attendly_logo.webp" alt=""><span>Attendly</span></div><div class="footer-links"><a href="../">హోమ్</a><a href="../blog">బ్లాగ్</a><a href="../faq">FAQ</a><a href="../support">సహాయం</a><a href="../privacy-policy">గోప్యత</a><a href="../terms">నిబంధనలు</a></div><div class="footer-links footer-more"><span>AppGenie:</span><a href="https://barbellfit.appgenie.in/">BarbellFit</a><a href="https://paypilot.appgenie.in/">PayPilot</a><a href="https://resume.appgenie.in/">ResumeAI</a><a href="https://appgenie.in/">AppGenie</a></div><div class="footer-copy">© <span data-year></span> Attendly</div></footer>
+  <script src="../script.js"></script>
+  <script>
+    (function () {
+      var T_ = {"invalid": "జరిగిన క్లాసులు (0 కంటే ఎక్కువ), 1 నుండి 100 మధ్య లక్ష్యం నమోదు చేయండి.", "over": "హాజరైన క్లాసులు జరిగిన క్లాసుల కంటే ఎక్కువ ఉండకూడదు.", "can_miss": "మీరు ఇంకా {m} క్లాసులు మానేసినా {t}% లోనే ఉంటారు.", "exact": "మీరు సరిగ్గా లక్ష్యం వద్ద ఉన్నారు. తదుపరి క్లాస్ మానేస్తే {t}% కంటే కిందకు వెళ్తారు.", "after": "ఆ తర్వాత, హాజరయ్యే ప్రతి క్లాస్ మరికొంత వెసులుబాటు ఇస్తుంది.", "t100": "ఒక క్లాస్ మానేశాక 100% లక్ష్యాన్ని తిరిగి పొందలేరు.", "t100_sub": "మీ సంస్థ నిజమైన కనీసం, ఉదా. 75%, ప్రయత్నించండి.", "need": "{t}% చేరడానికి తదుపరి {n} క్లాసులకు వరుసగా హాజరవ్వండి.", "takes": "అప్పుడు మీరు {h} క్లాసుల్లో {a} కి హాజరై ఉంటారు."};
+      function f(s, o) { return s.replace(/\{(\w+)\}/g, function (_, k) { return o[k]; }); }
+      var $ = function (id) { return document.getElementById(id); };
+      function update() {
+        var A = parseFloat($('attended').value), H = parseFloat($('held').value), T = parseFloat($('target').value) / 100;
+        var pctEl = $('pct'), msg = $('msg'), sub = $('sub');
+        msg.className = 'calc-msg';
+        if (!(H > 0) || !(A >= 0) || !(T > 0 && T <= 1)) { pctEl.textContent = '–'; msg.textContent = T_.invalid; sub.textContent = ''; return; }
+        if (A > H) { pctEl.textContent = '–'; msg.className += ' calc-error'; msg.textContent = T_.over; sub.textContent = ''; return; }
+        var pct = A / H * 100, tPct = Math.round(T * 1000) / 10;
+        pctEl.textContent = (Math.round(pct * 10) / 10) + '%';
+        pctEl.className = 'calc-pct' + (pct + 1e-9 < T * 100 ? ' low' : '');
+        if (pct + 1e-9 >= T * 100) {
+          var m = Math.floor(A / T - H + 1e-9);
+          msg.textContent = m > 0 ? f(T_.can_miss, {m: m, t: tPct}) : f(T_.exact, {t: tPct});
+          sub.textContent = T_.after;
+        } else if (T >= 1) {
+          msg.textContent = T_.t100; sub.textContent = T_.t100_sub;
+        } else {
+          var n = Math.ceil((T * H - A) / (1 - T) - 1e-9);
+          msg.textContent = f(T_.need, {n: n, t: tPct});
+          sub.textContent = f(T_.takes, {a: A + n, h: H + n});
+        }
+      }
+      ['attended', 'held', 'target'].forEach(function (id) { $(id).addEventListener('input', update); });
+      update();
+    })();
+  </script>
+</body>
+</html>

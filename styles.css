@@ -151,3 +151,8 @@ html,body{overflow-x:hidden}.page-hero{width:min(calc(100% - 48px),920px);margin
 @media(max-width:420px){.brand img{width:34px;height:34px}.brand span{font-size:17px}.footer-brand img{width:27px;height:27px}}
 .article-body .start-here{margin:42px 0 24px}.article-body .start-here a{color:var(--blue);font-weight:600}
 .guide-list{margin:18px 0 0;padding:0;list-style:none;border-top:1px solid var(--rule)}.guide-list li{border-bottom:1px solid var(--rule)}.guide-list a{display:block;padding:12px 0;color:var(--ink);font-size:14px;font-weight:500}.guide-list a:hover{color:var(--blue)}
+
+/* Language switcher + non-Latin scripts (translated calculator pages) */
+.lang-switch{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 22px}.lang-switch a{padding:5px 11px;border:1px solid var(--rule);border-radius:999px;color:var(--muted);font-size:12px;background:var(--white)}.lang-switch a:hover{color:var(--ink);border-color:#cfcde9}.lang-switch a[aria-current]{color:var(--white);background:var(--blue);border-color:var(--blue)}
+html:not([lang^="en"]) h1,html:not([lang^="en"]) h2,html:not([lang^="en"]) h3{font-family:var(--script-font,system-ui),sans-serif;letter-spacing:0;line-height:1.25}html:not([lang^="en"]) body{font-family:var(--script-font,system-ui),'Lexend',sans-serif}html:not([lang^="en"]) .page-hero h1{font-size:clamp(36px,5.5vw,60px)}html:not([lang^="en"]) .document h2{font-size:28px}html:not([lang^="en"]) .eyebrow{letter-spacing:.02em;text-transform:none;font-size:12px}
+html[dir="rtl"] .document ul{padding-left:0;padding-right:22px}html[dir="rtl"] .callout{border-left:0;border-right:3px solid var(--green);border-radius:13px 0 0 13px}

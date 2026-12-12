@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="hi-IN" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LPU अटेंडेंस कैलकुलेटर: 75% नियम, कितनी क्लासें छोड़ सकते हैं</title>
+  <meta name="description" content="मुफ़्त LPU अटेंडेंस कैलकुलेटर। LPU के 75% नियम से अपना प्रतिशत मिलाएं और जानें कितनी क्लासें छोड़ सकते हैं या अटेंड करनी हैं।">
+  <link rel="canonical" href="https://attendly.appgenie.in/hi/lpu-attendance-calculator">
+  <link rel="alternate" hreflang="en-IN" href="https://attendly.appgenie.in/lpu-attendance-calculator">
+  <link rel="alternate" hreflang="hi-IN" href="https://attendly.appgenie.in/hi/lpu-attendance-calculator">
+  <link rel="alternate" hreflang="x-default" href="https://attendly.appgenie.in/lpu-attendance-calculator">
+  <link rel="icon" type="image/png" href="../assets/attendly-logo-transparent.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="hi_IN">
+  <meta property="og:title" content="LPU अटेंडेंस कैलकुलेटर: 75% नियम, कितनी क्लासें छोड़ सकते हैं">
+  <meta property="og:description" content="मुफ़्त LPU अटेंडेंस कैलकुलेटर। LPU के 75% नियम से अपना प्रतिशत मिलाएं और जानें कितनी क्लासें छोड़ सकते हैं या अटेंड करनी हैं।">
+  <meta property="og:url" content="https://attendly.appgenie.in/hi/lpu-attendance-calculator">
+  <meta property="og:site_name" content="Attendly">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css"><style>:root{--script-font:'Noto Sans Devanagari'}
+    .calc{width:min(calc(100% - 48px),920px);margin:0 auto 60px;padding:clamp(24px,5vw,48px);border:1px solid var(--rule);border-radius:24px;background:var(--white);box-shadow:var(--shadow)}
+    .calc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+    .calc label{display:block;color:var(--muted);font-size:12px;font-weight:500}
+    .calc input{width:100%;margin-top:8px;padding:14px 16px;border:1px solid var(--rule);border-radius:14px;background:var(--paper);color:var(--ink);font:600 20px 'Lexend',system-ui,sans-serif}
+    .calc input:focus{outline:3px solid #c9c7ff;border-color:var(--blue)}
+    .calc-result{margin-top:26px;display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;padding:24px;border-radius:18px;background:var(--lilac)}
+    .calc-pct{font-family:'Fraunces',Georgia,serif;font-size:clamp(52px,9vw,78px);font-weight:600;line-height:1;letter-spacing:-.06em;color:var(--blue)}
+    .calc-pct.low{color:#e06f58}
+    .calc-msg{margin:0;font-size:16px;font-weight:500}
+    .calc-sub{margin:6px 0 0;color:var(--muted);font-size:13px}
+    .calc-error{color:#c0392b}
+    @media(max-width:640px){.calc-grid{grid-template-columns:1fr}.calc-result{grid-template-columns:1fr;gap:10px}.calc{width:min(calc(100% - 32px),920px)}}
+
+    .bands{width:100%;border-collapse:collapse;margin:14px 0 8px;font-size:15px}
+    .bands th,.bands td{padding:12px 14px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+    .bands th{font-weight:600;white-space:nowrap}
+    .college-links{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+    .college-links a{padding:8px 14px;border:1px solid var(--rule);border-radius:999px;text-decoration:none}</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "LPU अटेंडेंस कैलकुलेटर", "url": "https://attendly.appgenie.in/hi/lpu-attendance-calculator", "inLanguage": "hi-IN", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "मुफ़्त LPU अटेंडेंस कैलकुलेटर। LPU के 75% नियम से अपना प्रतिशत मिलाएं और जानें कितनी क्लासें छोड़ सकते हैं या अटेंड करनी हैं।", "publisher": {"@type": "Organization", "name": "AppGenie", "url": "https://appgenie.in/", "sameAs": ["https://www.instagram.com/appgenie.in/", "https://www.linkedin.com/company/147061982/"]}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "hi-IN", "mainEntity": [{"@type": "Question", "name": "क्या LPU कंडोनेशन मेरे पिछले सेमेस्टर पर निर्भर करता है?", "acceptedAnswer": {"@type": "Answer", "text": "हाँ। LPU की परीक्षा नीति कंडोन होने वाली कमी को पिछले टर्म की कुल अटेंडेंस से जोड़ती है: 4% तक (पहले 75–80%) से 10% तक (पहले 90% या ज़्यादा), एक टर्म में अधिकतम 10%।"}}, {"@type": "Question", "name": "LPU में 65% से नीचे होने पर क्या होता है?", "acceptedAnswer": {"@type": "Answer", "text": "अधिकतम 10% कंडोनेशन भी आपको 75% तक नहीं ला सकता, इसलिए उस कोर्स की एंड-टर्म परीक्षा से रोके जाने का खतरा है।"}}, {"@type": "Question", "name": "क्या LPU का अटेंडेंस नियम हर विषय पर है या कुल पर?", "acceptedAnswer": {"@type": "Answer", "text": "75% हर कोर्स पर लागू है। हर कोर्स अलग से ट्रैक करें ताकि एक कमज़ोर विषय आपको न फँसाए।"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Attendly", "item": "https://attendly.appgenie.in/"}, {"@type": "ListItem", "position": 2, "name": "अटेंडेंस कैलकुलेटर", "item": "https://attendly.appgenie.in/hi/attendance-calculator"}, {"@type": "ListItem", "position": 3, "name": "LPU", "item": "https://attendly.appgenie.in/hi/lpu-attendance-calculator"}]}</script>
+  <script async src="/clarity.js"></script>
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="../" aria-label="Attendly"><img src="../assets/attendly_logo.webp" alt=""><span>Attendly</span></a><nav class="nav" aria-label="Primary navigation"><a href="../">होम</a><a href="../blog">ब्लॉग</a><a href="../faq">FAQ</a><a href="../support">सहायता</a><a class="nav-cta" href="../download">ऐप पाएं <span aria-hidden="true">↗</span></a></nav></header>
+  <main>
+    <section class="page-hero">
+      <nav class="lang-switch" aria-label="Language"><a href="../lpu-attendance-calculator" hreflang="en-IN" lang="en-IN">English</a><a href="../hi/lpu-attendance-calculator" hreflang="hi-IN" lang="hi-IN" aria-current="true">हिन्दी</a></nav>
+      <p class="eyebrow"><a href="attendance-calculator">अटेंडेंस कैलकुलेटर</a> · LPU</p>
+      <h1>LPU अटेंडेंस कैलकुलेटर</h1>
+      <p>LPU के 75% नियम पर सेट। अटेंड की गई क्लासें और अब तक हुई क्लासें डालकर अपना प्रतिशत, कितनी क्लासें और छोड़ सकते हैं, या लगातार कितनी अटेंड करनी हैं, देखें।</p>
+    </section>
+
+    <section class="calc" aria-label="LPU अटेंडेंस कैलकुलेटर">
+      <div class="calc-grid">
+        <label>अटेंड की गई क्लासें<input id="attended" type="number" inputmode="numeric" min="0" value="54"></label>
+        <label>हुई कुल क्लासें<input id="held" type="number" inputmode="numeric" min="0" value="64"></label>
+        <label>लक्ष्य %<input id="target" type="number" inputmode="decimal" min="1" max="100" value="75"></label>
+      </div>
+      <div class="calc-result" aria-live="polite">
+        <div id="pct" class="calc-pct">–</div>
+        <div><p id="msg" class="calc-msg"></p><p id="sub" class="calc-sub"></p></div>
+      </div>
+    </section>
+
+    <section class="document">
+      <h2>LPU अटेंडेंस नियम</h2>
+      <p>LPU एंड-टर्म परीक्षा के लिए <strong>हर कोर्स में कम से कम 75% अटेंडेंस</strong> माँगता है। इसकी परीक्षा नीति वास्तविक मामलों में 10% तक की कमी को कंडोन करने की अनुमति देती है, जो पिछले टर्म की आपकी अटेंडेंस पर निर्भर करता है।</p>
+      <table class="bands"><thead><tr><th>आपकी अटेंडेंस</th><th>क्या होगा</th></tr></thead><tbody><tr><th>75% या ज़्यादा</th><td>एंड-टर्म परीक्षा के लिए पात्र। ज़्यादा अटेंडेंस पर कंटीन्यूअस असेसमेंट में अटेंडेंस मार्क्स भी मिलते हैं।</td></tr><tr><th>65% से 75% से कम</th><td>वास्तविक मामलों में, आपके पिछले अटेंडेंस रिकॉर्ड के आधार पर कंडोन हो सकता है। इसकी गारंटी नहीं है।</td></tr><tr><th>65% से कम</th><td>पूरा कंडोनेशन भी 75% तक नहीं पहुँचाता, इसलिए उस कोर्स की परीक्षा से रोके जाने का खतरा है।</td></tr></tbody></table>
+      <p class="calc-sub">स्रोत: LPU परीक्षा नीति, जैसी UMS पर छात्रों को प्रकाशित की गई। बैच और प्रोग्राम के हिसाब से नियम बदल सकते हैं। आपके डिपार्टमेंट का नया सर्कुलर ही अंतिम है।</p>
+      <h2>LPU छात्रों के लिए सुझाव</h2>
+      <ul><li>LPU का कंडोनेशन आपके पिछले टर्म पर निर्भर है, इसलिए इस टर्म की अच्छी अटेंडेंस अगले टर्म में आपको बचाती है।</li><li>अपना आधिकारिक कोर्स-वार आँकड़ा UMS पर देखें; परीक्षा विभाग वही इस्तेमाल करता है।</li><li>75% से ऊपर बैंड में अटेंडेंस मार्क्स मिलते हैं, इसलिए कुछ ज़्यादा क्लासें आपका CA स्कोर बढ़ा सकती हैं।</li></ul>
+      <h2>LPU में कितनी क्लासें छोड़ सकते हैं?</h2>
+      <p>LPU का न्यूनतम हर कोर्स में 75% है, और कंडोनेशन इसे 10 अंक तक बढ़ा सकता है, इसलिए असली सख़्त सीमा 65% है। अनुपस्थिति के हिसाब से इन दो आँकड़ों का मतलब:</p>
+      <table class="bands"><thead><tr><th>कोर्स में कुल क्लासें</th><th>75% पर छुट्टियाँ</th><th>65% पर छुट्टियाँ (केवल कंडोनेशन के साथ)</th></tr></thead><tbody><tr><th>30 क्लासें</th><td>7</td><td>10</td></tr><tr><th>45 क्लासें</th><td>11</td><td>15</td></tr><tr><th>60 क्लासें</th><td>15</td><td>21</td></tr></tbody></table>
+      
+      <h2>LPU कंडोनेशन आपके पिछले टर्म पर कैसे निर्भर है</h2><p>LPU की प्रकाशित परीक्षा नीति सबको पूरा 10% नहीं देती। कमी का कितना हिस्सा कंडोन हो सकता है, यह पिछले टर्म की आपकी कुल अटेंडेंस से जुड़ा है:</p><table class="bands"><thead><tr><th>पिछले टर्म में आपकी कुल अटेंडेंस</th><th>कितनी कमी कंडोन हो सकती है</th></tr></thead><tbody><tr><th>90% या ज़्यादा</th><td>10% तक</td></tr><tr><th>85% से 90% से कम</th><td>8% तक</td></tr><tr><th>80% से 85% से कम</th><td>6% तक</td></tr><tr><th>75% से 80% से कम</th><td>4% तक</td></tr></tbody></table><p>एक से ज़्यादा पिछले टर्म का लाभ जुड़ सकता है, लेकिन एक टर्म में कुल 10% की सीमा है। पहले टर्म के छात्रों का कोई रिकॉर्ड नहीं होता, इसलिए उनके लिए अपने प्रोग्राम का नियम देखें।</p><p class="calc-sub">स्रोत: छात्रों को दी गई LPU परीक्षा नीति (पुराना संस्करण; आपके बैच का UMS संस्करण अंतिम है)।</p>
+      <h2>एक उदाहरण</h2>
+      <p>बीमारी के बाद इस टर्म एक कोर्स में आप 67% पर हैं। आपके पिछले दो टर्म 80–85% बैंड में थे, हर एक 6% का। कुल 12%, जो 10% पर सीमित होकर आपको 77% पर ले जाता है, यानी 75% से ऊपर। अगर पिछले टर्म 75–80% बैंड में होते, तो 4% + 4% = 8% मिलता और आप ठीक 75% पर पहुँचते, बिना किसी गुंजाइश के।</p>
+      <h2>LPU अटेंडेंस FAQ</h2>
+      <details class="faq" open><summary>क्या LPU कंडोनेशन मेरे पिछले सेमेस्टर पर निर्भर करता है?</summary><p>हाँ। LPU की परीक्षा नीति कंडोन होने वाली कमी को पिछले टर्म की कुल अटेंडेंस से जोड़ती है: 4% तक (पहले 75–80%) से 10% तक (पहले 90% या ज़्यादा), एक टर्म में अधिकतम 10%।</p></details><details class="faq"><summary>LPU में 65% से नीचे होने पर क्या होता है?</summary><p>अधिकतम 10% कंडोनेशन भी आपको 75% तक नहीं ला सकता, इसलिए उस कोर्स की एंड-टर्म परीक्षा से रोके जाने का खतरा है।</p></details><details class="faq"><summary>क्या LPU का अटेंडेंस नियम हर विषय पर है या कुल पर?</summary><p>75% हर कोर्स पर लागू है। हर कोर्स अलग से ट्रैक करें ताकि एक कमज़ोर विषय आपको न फँसाए।</p></details>
+      <h2>दूसरे कॉलेजों के कैलकुलेटर</h2>
+      <div class="college-links"><a href="srm-attendance-calculator">SRM</a><a href="vit-attendance-calculator">VIT</a><a href="kl-university-attendance-calculator">KL University</a><a href="jain-university-attendance-calculator">Jain University</a><a href="../sastra-attendance-calculator">SASTRA</a><a href="attendance-calculator">किसी भी कॉलेज के लिए</a></div>
+
+      <h2>हर बंक से पहले हिसाब लगाना बंद करें</h2>
+      <p>Attendly हर विषय की अटेंडेंस रखता है, हर क्लास के बाद आपका प्रतिशत दिखाता है और बताता है कि आप कितनी क्लासें छोड़ सकते हैं, आपके कॉलेज के लक्ष्य के साथ। <a href="../download">Attendly डाउनलोड करें</a>.</p>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="footer-brand"><img src="../assets/attendly_logo.webp" alt=""><span>Attendly</span></div><div class="footer-links"><a href="../">होम</a><a href="../blog">ब्लॉग</a><a href="../faq">FAQ</a><a href="../support">सहायता</a><a href="../privacy-policy">गोपनीयता</a><a href="../terms">शर्तें</a></div><div class="footer-links footer-more"><span>AppGenie:</span><a href="https://barbellfit.appgenie.in/">BarbellFit</a><a href="https://paypilot.appgenie.in/">PayPilot</a><a href="https://resume.appgenie.in/">ResumeAI</a><a href="https://appgenie.in/">AppGenie</a></div><div class="footer-copy">© <span data-year></span> Attendly</div></footer>
+  <script src="../script.js"></script>
+  <script>
+    (function () {
+      var T_ = {"invalid": "हुई क्लासें (0 से ज़्यादा) और 1 से 100 के बीच का लक्ष्य डालें।", "over": "अटेंड की गई क्लासें हुई क्लासों से ज़्यादा नहीं हो सकतीं।", "can_miss": "आप {m} और क्लासें छोड़ सकते हैं और फिर भी {t}% पर रहेंगे।", "exact": "आप ठीक लक्ष्य पर हैं। अगली क्लास छोड़ी तो {t}% से नीचे चले जाएंगे।", "after": "उसके बाद, अटेंड की गई हर क्लास थोड़ी और गुंजाइश देती है।", "t100": "एक क्लास छूटने के बाद 100% लक्ष्य वापस नहीं पाया जा सकता।", "t100_sub": "अपने संस्थान का असली न्यूनतम, जैसे 75%, डालकर देखें।", "need": "{t}% तक पहुँचने के लिए लगातार अगली {n} क्लासें अटेंड करें।", "takes": "इससे आप {h} में से {a} क्लासों पर पहुँच जाएंगे।"};
+      function f(s, o) { return s.replace(/\{(\w+)\}/g, function (_, k) { return o[k]; }); }
+      var $ = function (id) { return document.getElementById(id); };
+      function update() {
+        var A = parseFloat($('attended').value), H = parseFloat($('held').value), T = parseFloat($('target').value) / 100;
+        var pctEl = $('pct'), msg = $('msg'), sub = $('sub');
+        msg.className = 'calc-msg';
+        if (!(H > 0) || !(A >= 0) || !(T > 0 && T <= 1)) { pctEl.textContent = '–'; msg.textContent = T_.invalid; sub.textContent = ''; return; }
+        if (A > H) { pctEl.textContent = '–'; msg.className += ' calc-error'; msg.textContent = T_.over; sub.textContent = ''; return; }
+        var pct = A / H * 100, tPct = Math.round(T * 1000) / 10;
+        pctEl.textContent = (Math.round(pct * 10) / 10) + '%';
+        pctEl.className = 'calc-pct' + (pct + 1e-9 < T * 100 ? ' low' : '');
+        if (pct + 1e-9 >= T * 100) {
+          var m = Math.floor(A / T - H + 1e-9);
+          msg.textContent = m > 0 ? f(T_.can_miss, {m: m, t: tPct}) : f(T_.exact, {t: tPct});
+          sub.textContent = T_.after;
+        } else if (T >= 1) {
+          msg.textContent = T_.t100; sub.textContent = T_.t100_sub;
+        } else {
+          var n = Math.ceil((T * H - A) / (1 - T) - 1e-9);
+          msg.textContent = f(T_.need, {n: n, t: tPct});
+          sub.textContent = f(T_.takes, {a: A + n, h: H + n});
+        }
+      }
+      ['attended', 'held', 'target'].forEach(function (id) { $(id).addEventListener('input', update); });
+      update();
+    })();
+  </script>
+</body>
+</html>

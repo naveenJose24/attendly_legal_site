@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ml-IN" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SRM അറ്റൻഡൻസ് കാൽക്കുലേറ്റർ: 75% നിയമം, എത്ര ക്ലാസുകൾ മുടക്കാം</title>
+  <meta name="description" content="സൗജന്യ SRM അറ്റൻഡൻസ് കാൽക്കുലേറ്റർ. SRM-ന്റെ 75% നിയമവുമായി നിങ്ങളുടെ ശതമാനം താരതമ്യം ചെയ്ത് എത്ര ക്ലാസുകൾ മുടക്കാം എന്ന് അറിയൂ.">
+  <link rel="canonical" href="https://attendly.appgenie.in/ml/srm-attendance-calculator">
+  <link rel="alternate" hreflang="en-IN" href="https://attendly.appgenie.in/srm-attendance-calculator">
+  <link rel="alternate" hreflang="hi-IN" href="https://attendly.appgenie.in/hi/srm-attendance-calculator">
+  <link rel="alternate" hreflang="ml-IN" href="https://attendly.appgenie.in/ml/srm-attendance-calculator">
+  <link rel="alternate" hreflang="ta-IN" href="https://attendly.appgenie.in/ta/srm-attendance-calculator">
+  <link rel="alternate" hreflang="te-IN" href="https://attendly.appgenie.in/te/srm-attendance-calculator">
+  <link rel="alternate" hreflang="x-default" href="https://attendly.appgenie.in/srm-attendance-calculator">
+  <link rel="icon" type="image/png" href="../assets/attendly-logo-transparent.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ml_IN">
+  <meta property="og:title" content="SRM അറ്റൻഡൻസ് കാൽക്കുലേറ്റർ: 75% നിയമം, എത്ര ക്ലാസുകൾ മുടക്കാം">
+  <meta property="og:description" content="സൗജന്യ SRM അറ്റൻഡൻസ് കാൽക്കുലേറ്റർ. SRM-ന്റെ 75% നിയമവുമായി നിങ്ങളുടെ ശതമാനം താരതമ്യം ചെയ്ത് എത്ര ക്ലാസുകൾ മുടക്കാം എന്ന് അറിയൂ.">
+  <meta property="og:url" content="https://attendly.appgenie.in/ml/srm-attendance-calculator">
+  <meta property="og:site_name" content="Attendly">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css"><style>:root{--script-font:'Noto Sans Malayalam'}
+    .calc{width:min(calc(100% - 48px),920px);margin:0 auto 60px;padding:clamp(24px,5vw,48px);border:1px solid var(--rule);border-radius:24px;background:var(--white);box-shadow:var(--shadow)}
+    .calc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+    .calc label{display:block;color:var(--muted);font-size:12px;font-weight:500}
+    .calc input{width:100%;margin-top:8px;padding:14px 16px;border:1px solid var(--rule);border-radius:14px;background:var(--paper);color:var(--ink);font:600 20px 'Lexend',system-ui,sans-serif}
+    .calc input:focus{outline:3px solid #c9c7ff;border-color:var(--blue)}
+    .calc-result{margin-top:26px;display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;padding:24px;border-radius:18px;background:var(--lilac)}
+    .calc-pct{font-family:'Fraunces',Georgia,serif;font-size:clamp(52px,9vw,78px);font-weight:600;line-height:1;letter-spacing:-.06em;color:var(--blue)}
+    .calc-pct.low{color:#e06f58}
+    .calc-msg{margin:0;font-size:16px;font-weight:500}
+    .calc-sub{margin:6px 0 0;color:var(--muted);font-size:13px}
+    .calc-error{color:#c0392b}
+    @media(max-width:640px){.calc-grid{grid-template-columns:1fr}.calc-result{grid-template-columns:1fr;gap:10px}.calc{width:min(calc(100% - 32px),920px)}}
+
+    .bands{width:100%;border-collapse:collapse;margin:14px 0 8px;font-size:15px}
+    .bands th,.bands td{padding:12px 14px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+    .bands th{font-weight:600;white-space:nowrap}
+    .college-links{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+    .college-links a{padding:8px 14px;border:1px solid var(--rule);border-radius:999px;text-decoration:none}</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "SRM അറ്റൻഡൻസ് കാൽക്കുലേറ്റർ", "url": "https://attendly.appgenie.in/ml/srm-attendance-calculator", "inLanguage": "ml-IN", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "സൗജന്യ SRM അറ്റൻഡൻസ് കാൽക്കുലേറ്റർ. SRM-ന്റെ 75% നിയമവുമായി നിങ്ങളുടെ ശതമാനം താരതമ്യം ചെയ്ത് എത്ര ക്ലാസുകൾ മുടക്കാം എന്ന് അറിയൂ.", "publisher": {"@type": "Organization", "name": "AppGenie", "url": "https://appgenie.in/", "sameAs": ["https://www.instagram.com/appgenie.in/", "https://www.linkedin.com/company/147061982/"]}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ml-IN", "mainEntity": [{"@type": "Question", "name": "SRM-ൽ ലാബ് വെവ്വേറെ കണക്കാക്കുമോ?", "acceptedAnswer": {"@type": "Answer", "text": "ഉവ്വ്. 75% നിയമം തിയറിയും നോൺ-തിയറിയും ഉൾപ്പെടെ ഓരോ വിഷയത്തിനും ബാധകമാണ്, അതിനാൽ ഒരു ലാബ് അതിന്റെ സ്വന്തം സെഷനുകൾ വെച്ചാണ് കണക്കാക്കുന്നത്."}}, {"@type": "Question", "name": "SRM എൻഡ്-സെമസ്റ്റർ പരീക്ഷയ്ക്ക് അറ്റൻഡൻസ് മാത്രമാണോ വ്യവസ്ഥ?", "acceptedAnswer": {"@type": "Answer", "text": "അല്ല. 75% അറ്റൻഡൻസിനൊപ്പം ഓരോ വിഷയത്തിലും 50% ഇന്റേണൽ മാർക്കും SRM-ന്റെ എക്സാം FAQ പറയുന്നു."}}, {"@type": "Question", "name": "SRM-ൽ 75%-ൽ താഴെ പോയാൽ എന്ത് സംഭവിക്കും?", "acceptedAnswer": {"@type": "Answer", "text": "ആ വിഷയത്തിന്റെ എൻഡ്-സെമസ്റ്റർ പരീക്ഷ എഴുതാൻ കഴിയില്ല. കുറവ് നികത്താൻ കോമ്പൻസേറ്ററി കോഴ്സ് അല്ലെങ്കിൽ റീ-രജിസ്ട്രേഷൻ എന്നിവയിലേക്കാണ് റെഗുലേഷൻസ് വിദ്യാർഥികളെ നയിക്കുന്നത്."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Attendly", "item": "https://attendly.appgenie.in/"}, {"@type": "ListItem", "position": 2, "name": "അറ്റൻഡൻസ് കാൽക്കുലേറ്റർ", "item": "https://attendly.appgenie.in/ml/attendance-calculator"}, {"@type": "ListItem", "position": 3, "name": "SRM", "item": "https://attendly.appgenie.in/ml/srm-attendance-calculator"}]}</script>
+  <script async src="/clarity.js"></script>
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="../" aria-label="Attendly"><img src="../assets/attendly_logo.webp" alt=""><span>Attendly</span></a><nav class="nav" aria-label="Primary navigation"><a href="../">ഹോം</a><a href="../blog">ബ്ലോഗ്</a><a href="../faq">FAQ</a><a href="../support">സഹായം</a><a class="nav-cta" href="../download">ആപ്പ് നേടൂ <span aria-hidden="true">↗</span></a></nav></header>
+  <main>
+    <section class="page-hero">
+      <nav class="lang-switch" aria-label="Language"><a href="../srm-attendance-calculator" hreflang="en-IN" lang="en-IN">English</a><a href="../hi/srm-attendance-calculator" hreflang="hi-IN" lang="hi-IN">हिन्दी</a><a href="../ml/srm-attendance-calculator" hreflang="ml-IN" lang="ml-IN" aria-current="true">മലയാളം</a><a href="../ta/srm-attendance-calculator" hreflang="ta-IN" lang="ta-IN">தமிழ்</a><a href="../te/srm-attendance-calculator" hreflang="te-IN" lang="te-IN">తెలుగు</a></nav>
+      <p class="eyebrow"><a href="attendance-calculator">അറ്റൻഡൻസ് കാൽക്കുലേറ്റർ</a> · SRM</p>
+      <h1>SRM അറ്റൻഡൻസ് കാൽക്കുലേറ്റർ</h1>
+      <p>SRM-ന്റെ 75% നിയമത്തിലേക്ക് സെറ്റ് ചെയ്തത്. പങ്കെടുത്ത ക്ലാസുകളും ഇതുവരെ നടന്ന ക്ലാസുകളും നൽകി നിങ്ങളുടെ ശതമാനം, ഇനി മുടക്കാവുന്ന ക്ലാസുകൾ, അല്ലെങ്കിൽ തുടർച്ചയായി പങ്കെടുക്കേണ്ട ക്ലാസുകൾ എന്നിവ കാണുക.</p>
+    </section>
+
+    <section class="calc" aria-label="SRM അറ്റൻഡൻസ് കാൽക്കുലേറ്റർ">
+      <div class="calc-grid">
+        <label>പങ്കെടുത്ത ക്ലാസുകൾ<input id="attended" type="number" inputmode="numeric" min="0" value="54"></label>
+        <label>നടന്ന ക്ലാസുകൾ<input id="held" type="number" inputmode="numeric" min="0" value="64"></label>
+        <label>ലക്ഷ്യം %<input id="target" type="number" inputmode="decimal" min="1" max="100" value="75"></label>
+      </div>
+      <div class="calc-result" aria-live="polite">
+        <div id="pct" class="calc-pct">–</div>
+        <div><p id="msg" class="calc-msg"></p><p id="sub" class="calc-sub"></p></div>
+      </div>
+    </section>
+
+    <section class="document">
+      <h2>SRM അറ്റൻഡൻസ് നിയമം</h2>
+      <p>എൻഡ്-സെമസ്റ്റർ പരീക്ഷ എഴുതാൻ SRM-ൽ തിയറിയും നോൺ-തിയറിയും ഉൾപ്പെടെ <strong>ഓരോ വിഷയത്തിലും 75% അറ്റൻഡൻസ്</strong> വേണം. ഓരോ വിഷയത്തിലും 50% ഇന്റേണൽ മാർക്ക് രണ്ടാമത്തെ വ്യവസ്ഥയായി SRM-ന്റെ എക്സാം FAQ പറയുന്നു.</p>
+      <table class="bands"><thead><tr><th>നിങ്ങളുടെ അറ്റൻഡൻസ്</th><th>എന്ത് സംഭവിക്കും</th></tr></thead><tbody><tr><th>75% അല്ലെങ്കിൽ കൂടുതൽ</th><td>എൻഡ്-സെമസ്റ്റർ പരീക്ഷ എഴുതാം (ഇന്റേണലും പാസായാൽ).</td></tr><tr><th>75%-ൽ താഴെ</th><td>ആ വിഷയത്തിന്റെ എൻഡ്-സെമസ്റ്റർ പരീക്ഷ എഴുതാൻ അനുവദിക്കില്ല. കുറവ് നികത്താൻ കോമ്പൻസേറ്ററി കോഴ്സ് അല്ലെങ്കിൽ റീ-രജിസ്ട്രേഷൻ എന്നിവയാണ് റെഗുലേഷൻസ് നിർദേശിക്കുന്നത്.</td></tr></tbody></table>
+      <p class="calc-sub">ഉറവിടം: <a href="https://apply.srmuniversity.ac.in/faq" rel="nofollow noopener" target="_blank">SRM exam FAQ</a> · <a href="https://webstor.srmist.edu.in/web_assets/srm_mainsite/files/2018/btech-regulations-2015.pdf" rel="nofollow noopener" target="_blank">SRMIST B.Tech regulations</a>. ബാച്ചും പ്രോഗ്രാമും അനുസരിച്ച് നിയമങ്ങൾ മാറാം. നിങ്ങളുടെ ഡിപ്പാർട്ട്മെന്റിന്റെ ഏറ്റവും പുതിയ സർക്കുലറാണ് അന്തിമം.</p>
+      <h2>SRM വിദ്യാർഥികൾക്കുള്ള നുറുങ്ങുകൾ</h2>
+      <ul><li>75% ഓരോ വിഷയത്തിനുമാണ്, അതിനാൽ ആകെ ശരാശരി മാത്രമല്ല, SRM പോർട്ടലിൽ ഓരോ കോഴ്സും പരിശോധിക്കുക.</li><li>ലാബും നോൺ-തിയറി കോഴ്സുകളും കണക്കിൽ വരും. ലാബിൽ സെഷനുകൾ കുറവായതിനാൽ ഒരു ലാബ് മുടക്കുന്നത് കൂടുതൽ ബാധിക്കും.</li><li>ക്യാമ്പസുകൾ (Kattankulathur, Ramapuram, Vadapalani, NCR, AP, Sonepat) സ്വന്തം സർക്കുലറുകൾ ഇറക്കുന്നു. നിങ്ങളുടെ ക്യാമ്പസിൽ വ്യത്യാസമുണ്ടോ എന്ന് ഡിപ്പാർട്ട്മെന്റിനോട് ചോദിക്കുക.</li></ul>
+      <h2>SRM-ൽ എത്ര ക്ലാസുകൾ മുടക്കാം?</h2>
+      <p>SRM തിയറിക്കും ലാബിനും ഒരുപോലെ, ഓരോ വിഷയത്തിനും 75% ബാധകമാക്കുന്നു. ലാബുകളിൽ സെഷനുകൾ വളരെ കുറവായതിനാൽ ഓരോ അവധിക്കും വില കൂടുതലാണ്.</p>
+      <table class="bands"><thead><tr><th>കോഴ്സ് തരം (ഉദാഹരണം)</th><th>സെമസ്റ്ററിലെ സെഷനുകൾ</th><th>75%-ൽ മുടക്കാവുന്ന പരമാവധി</th></tr></thead><tbody><tr><th>തിയറി കോഴ്സ്</th><td>60</td><td>15</td></tr><tr><th>തിയറി കോഴ്സ്</th><td>45</td><td>11</td></tr><tr><th>ലാബ് കോഴ്സ്</th><td>15</td><td>3</td></tr><tr><th>ലാബ് കോഴ്സ്</th><td>12</td><td>3</td></tr></tbody></table>
+      <p class="calc-sub">സെഷനുകളുടെ എണ്ണം കോഴ്സ് അനുസരിച്ച് മാറും; നിങ്ങളുടേത് SRM പോർട്ടലിൽ പരിശോധിക്കുക.</p>
+      <h2>ഒന്നല്ല, രണ്ട് വ്യവസ്ഥകൾ</h2><p>എൻഡ്-സെമസ്റ്റർ പരീക്ഷയ്ക്ക് 75% അറ്റൻഡൻസും ഓരോ വിഷയത്തിലും 50% ഇന്റേണലും വെവ്വേറെ വ്യവസ്ഥകളായി SRM-ന്റെ എക്സാം FAQ പറയുന്നു. അറ്റൻഡൻസ് മാത്രം പാസായാൽ പോരാ, നല്ല ഇന്റേണൽ മാർക്ക് അറ്റൻഡൻസ് കുറവ് നികത്തുകയുമില്ല.</p>
+      <h2>ഒരു ഉദാഹരണം</h2>
+      <p>12 സെഷനുള്ള ഒരു ലാബിൽ 3 സെഷൻ മുടക്കിയാൽ നിങ്ങൾ കൃത്യം 75%-ലാണ്; നാലാമത്തേത് 66.7%-ലേക്കും ആ ലാബ് പരീക്ഷയ്ക്ക് പുറത്തേക്കും എത്തിക്കും. 60 മണിക്കൂർ തിയറി കോഴ്സിൽ അതേ മൂന്ന് അവധി 95% ബാക്കി വെക്കും.</p>
+      <h2>SRM അറ്റൻഡൻസ് FAQ</h2>
+      <details class="faq" open><summary>SRM-ൽ ലാബ് വെവ്വേറെ കണക്കാക്കുമോ?</summary><p>ഉവ്വ്. 75% നിയമം തിയറിയും നോൺ-തിയറിയും ഉൾപ്പെടെ ഓരോ വിഷയത്തിനും ബാധകമാണ്, അതിനാൽ ഒരു ലാബ് അതിന്റെ സ്വന്തം സെഷനുകൾ വെച്ചാണ് കണക്കാക്കുന്നത്.</p></details><details class="faq"><summary>SRM എൻഡ്-സെമസ്റ്റർ പരീക്ഷയ്ക്ക് അറ്റൻഡൻസ് മാത്രമാണോ വ്യവസ്ഥ?</summary><p>അല്ല. 75% അറ്റൻഡൻസിനൊപ്പം ഓരോ വിഷയത്തിലും 50% ഇന്റേണൽ മാർക്കും SRM-ന്റെ എക്സാം FAQ പറയുന്നു.</p></details><details class="faq"><summary>SRM-ൽ 75%-ൽ താഴെ പോയാൽ എന്ത് സംഭവിക്കും?</summary><p>ആ വിഷയത്തിന്റെ എൻഡ്-സെമസ്റ്റർ പരീക്ഷ എഴുതാൻ കഴിയില്ല. കുറവ് നികത്താൻ കോമ്പൻസേറ്ററി കോഴ്സ് അല്ലെങ്കിൽ റീ-രജിസ്ട്രേഷൻ എന്നിവയിലേക്കാണ് റെഗുലേഷൻസ് വിദ്യാർഥികളെ നയിക്കുന്നത്.</p></details>
+      <h2>മറ്റ് കോളേജ് കാൽക്കുലേറ്ററുകൾ</h2>
+      <div class="college-links"><a href="vit-attendance-calculator">VIT</a><a href="../kl-university-attendance-calculator">KL University</a><a href="../lpu-attendance-calculator">LPU</a><a href="jain-university-attendance-calculator">Jain University</a><a href="../sastra-attendance-calculator">SASTRA</a><a href="attendance-calculator">ഏത് കോളേജിനും</a></div>
+
+      <h2>ഓരോ ബങ്കിനും മുമ്പ് കണക്കുകൂട്ടേണ്ട</h2>
+      <p>Attendly ഓരോ വിഷയത്തിലെയും അറ്റൻഡൻസ് സൂക്ഷിക്കുന്നു, ഓരോ ക്ലാസിനു ശേഷവും ശതമാനം കാണിക്കുന്നു, ഇനി എത്ര ക്ലാസുകൾ മുടക്കാമെന്നും പറയുന്നു. നിങ്ങളുടെ കോളേജിന്റെ ലക്ഷ്യം അതിൽ തന്നെയുണ്ട്. <a href="../download">Attendly ഡൗൺലോഡ് ചെയ്യൂ</a>.</p>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="footer-brand"><img src="../assets/attendly_logo.webp" alt=""><span>Attendly</span></div><div class="footer-links"><a href="../">ഹോം</a><a href="../blog">ബ്ലോഗ്</a><a href="../faq">FAQ</a><a href="../support">സഹായം</a><a href="../privacy-policy">സ്വകാര്യത</a><a href="../terms">നിബന്ധനകൾ</a></div><div class="footer-links footer-more"><span>AppGenie:</span><a href="https://barbellfit.appgenie.in/">BarbellFit</a><a href="https://paypilot.appgenie.in/">PayPilot</a><a href="https://resume.appgenie.in/">ResumeAI</a><a href="https://appgenie.in/">AppGenie</a></div><div class="footer-copy">© <span data-year></span> Attendly</div></footer>
+  <script src="../script.js"></script>
+  <script>
+    (function () {
+      var T_ = {"invalid": "നടന്ന ക്ലാസുകൾ (0-ൽ കൂടുതൽ), 1 മുതൽ 100 വരെയുള്ള ലക്ഷ്യം എന്നിവ നൽകുക.", "over": "പങ്കെടുത്ത ക്ലാസുകൾ നടന്ന ക്ലാസുകളേക്കാൾ കൂടുതലാകാൻ പാടില്ല.", "can_miss": "ഇനി {m} ക്ലാസുകൾ വരെ മുടക്കിയാലും {t}% നിലനിൽക്കും.", "exact": "നിങ്ങൾ കൃത്യം ലക്ഷ്യത്തിലാണ്. അടുത്ത ക്ലാസ് മുടക്കിയാൽ {t}%-ൽ താഴെ പോകും.", "after": "അതിനു ശേഷം, പങ്കെടുക്കുന്ന ഓരോ ക്ലാസും കുറച്ചുകൂടി ഇടം നൽകും.", "t100": "ഒരു ക്ലാസ് മുടങ്ങിയാൽ 100% ലക്ഷ്യം തിരിച്ചുപിടിക്കാൻ കഴിയില്ല.", "t100_sub": "നിങ്ങളുടെ സ്ഥാപനത്തിന്റെ യഥാർഥ മിനിമം (ഉദാ. 75%) നൽകി നോക്കൂ.", "need": "{t}% എത്താൻ അടുത്ത {n} ക്ലാസുകളിൽ തുടർച്ചയായി പങ്കെടുക്കുക.", "takes": "അപ്പോൾ നിങ്ങൾ {h} ക്ലാസുകളിൽ {a} എണ്ണത്തിൽ പങ്കെടുത്തിരിക്കും."};
+      function f(s, o) { return s.replace(/\{(\w+)\}/g, function (_, k) { return o[k]; }); }
+      var $ = function (id) { return document.getElementById(id); };
+      function update() {
+        var A = parseFloat($('attended').value), H = parseFloat($('held').value), T = parseFloat($('target').value) / 100;
+        var pctEl = $('pct'), msg = $('msg'), sub = $('sub');
+        msg.className = 'calc-msg';
+        if (!(H > 0) || !(A >= 0) || !(T > 0 && T <= 1)) { pctEl.textContent = '–'; msg.textContent = T_.invalid; sub.textContent = ''; return; }
+        if (A > H) { pctEl.textContent = '–'; msg.className += ' calc-error'; msg.textContent = T_.over; sub.textContent = ''; return; }
+        var pct = A / H * 100, tPct = Math.round(T * 1000) / 10;
+        pctEl.textContent = (Math.round(pct * 10) / 10) + '%';
+        pctEl.className = 'calc-pct' + (pct + 1e-9 < T * 100 ? ' low' : '');
+        if (pct + 1e-9 >= T * 100) {
+          var m = Math.floor(A / T - H + 1e-9);
+          msg.textContent = m > 0 ? f(T_.can_miss, {m: m, t: tPct}) : f(T_.exact, {t: tPct});
+          sub.textContent = T_.after;
+        } else if (T >= 1) {
+          msg.textContent = T_.t100; sub.textContent = T_.t100_sub;
+        } else {
+          var n = Math.ceil((T * H - A) / (1 - T) - 1e-9);
+          msg.textContent = f(T_.need, {n: n, t: tPct});
+          sub.textContent = f(T_.takes, {a: A + n, h: H + n});
+        }
+      }
+      ['attended', 'held', 'target'].forEach(function (id) { $(id).addEventListener('input', update); });
+      update();
+    })();
+  </script>
+</body>
+</html>
