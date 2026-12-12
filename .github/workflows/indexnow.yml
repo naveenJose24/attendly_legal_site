@@ -1,0 +1,14 @@
+name: IndexNow
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait for the deploy to go live
+        run: sleep 150
+      - name: Submit sitemap URLs to IndexNow
+        run: python3 tool/indexnow.py https://attendly.appgenie.in 603168423c7ec1c38e596c941207d6af sitemap*.xml

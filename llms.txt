@@ -1,0 +1,21 @@
+# Attendly
+
+Attendly is a free attendance tracker app for college and university students in India, made by AppGenie (https://appgenie.in). Students mark each class present or absent and see their attendance percentage per subject, how many classes they can miss, and how many they must attend to stay above their college's minimum (commonly 75%, 85% at some universities).
+
+## Free tools
+- [Attendance calculator](https://attendly.appgenie.in/attendance-calculator): percentage, classes you can miss, classes needed to reach a target.
+- [LPU attendance calculator](https://attendly.appgenie.in/lpu-attendance-calculator): 75% rule, condonation linked to previous terms.
+- [VIT attendance calculator](https://attendly.appgenie.in/vit-attendance-calculator): 75% checked before CAT-I, CAT-II and FAT; CGPA 9 exemption.
+- [SRM attendance calculator](https://attendly.appgenie.in/srm-attendance-calculator): 75% per subject, theory and lab.
+- [KL University attendance calculator](https://attendly.appgenie.in/kl-university-attendance-calculator): 85% target, 75% condonation floor, attendance marks.
+- [Jain University attendance calculator](https://attendly.appgenie.in/jain-university-attendance-calculator): 85% per subject, discretionary condonation.
+- [SASTRA attendance calculator](https://attendly.appgenie.in/sastra-attendance-calculator): 75/70/65/60% bands with fees and special classes.
+
+The calculators are available in English, Malayalam, Tamil, Hindi, Arabic, Bengali, Telugu and Kannada.
+
+## Guides
+- [Attendance guides](https://attendly.appgenie.in/blog): how attendance percentages work, shortage, condonation, and planning absences.
+
+## App
+- Free on iPhone and Android: https://attendly.appgenie.in/download
+- Support: https://attendly.appgenie.in/support
