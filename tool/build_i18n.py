@@ -30,8 +30,8 @@ LANGS = {  # code: (hreflang, og locale, native name, dir)
     "bn": ("bn-IN", "bn_IN", "বাংলা", "ltr"),
     "ar": ("ar", "ar_AE", "العربية", "rtl"),
 }
-FONTS = {"hi": "Noto Sans Devanagari", "ml": "Noto Sans Malayalam", "ta": "Noto Sans Tamil", "te": "Noto Sans Telugu",
-         "kn": "Noto Sans Kannada", "bn": "Noto Sans Bengali", "ar": "Noto Sans Arabic"}
+FONTS = {"hi": "Anek Devanagari", "ml": "Anek Malayalam", "ta": "Anek Tamil", "te": "Anek Telugu",
+         "kn": "Anek Kannada", "bn": "Anek Bangla", "ar": "Cairo"}
 CALC_CSS = ".calc{width:min(calc(100% - 48px),920px);margin:0 auto 60px;padding:clamp(24px,5vw,48px);border:1px solid var(--rule);border-radius:24px;background:var(--white);box-shadow:var(--shadow)}\n    .calc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}\n    .calc label{display:block;color:var(--muted);font-size:12px;font-weight:500}\n    .calc input{width:100%;margin-top:8px;padding:14px 16px;border:1px solid var(--rule);border-radius:14px;background:var(--paper);color:var(--ink);font:600 20px 'Lexend',system-ui,sans-serif}\n    .calc input:focus{outline:3px solid #c9c7ff;border-color:var(--blue)}\n    .calc-result{margin-top:26px;display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;padding:24px;border-radius:18px;background:var(--lilac)}\n    .calc-pct{font-family:'Fraunces',Georgia,serif;font-size:clamp(52px,9vw,78px);font-weight:600;line-height:1;letter-spacing:-.06em;color:var(--blue)}\n    .calc-pct.low{color:#e06f58}\n    .calc-msg{margin:0;font-size:16px;font-weight:500}\n    .calc-sub{margin:6px 0 0;color:var(--muted);font-size:13px}\n    .calc-error{color:#c0392b}\n    @media(max-width:640px){.calc-grid{grid-template-columns:1fr}.calc-result{grid-template-columns:1fr;gap:10px}.calc{width:min(calc(100% - 32px),920px)}}\n\n    .bands{width:100%;border-collapse:collapse;margin:14px 0 8px;font-size:15px}\n    .bands th,.bands td{padding:12px 14px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}\n    .bands th{font-weight:600;white-space:nowrap}\n    .college-links{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}\n    .college-links a{padding:8px 14px;border:1px solid var(--rule);border-radius:999px;text-decoration:none}"
 ORDER = ["en", "hi", "ml", "ta", "te", "kn", "bn", "ar"]
 
@@ -241,7 +241,7 @@ def render(langs, code, key):
   <meta property="og:url" content="{page_url}">
   <meta property="og:site_name" content="Attendly">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family={FONTS[code].replace(' ', '+')}:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family={FONTS[code].replace(' ', '+')}:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css"><style>:root{{--script-font:'{FONTS[code]}'}}\n    {CALC_CSS}</style>{lds}
   <script async src="/clarity.js"></script>
 </head>
