@@ -570,6 +570,107 @@
     ]
   },
   {
+    "slug": "od-medical-leave-attendance",
+    "title": "On-Duty (OD) and Medical Leave: How They Affect Your Attendance",
+    "description": "How on-duty and medical leave are usually counted in college attendance, what proof to keep, and how to track them so your percentage stays accurate.",
+    "keyword": "OD and medical leave attendance",
+    "category": "Policy & Planning",
+    "alt": "Student desk with notebook, college ID card, first-aid kit and laptop",
+    "answer": "On-duty (OD) and medical leave are usually not counted as plain absences if they are approved, but the rules differ by college. Get approval in writing, keep the proof, and track approved leave separately so you know your percentage with and without it.",
+    "sections": [
+      {
+        "heading": "What OD and medical leave usually mean",
+        "paragraphs": [
+          "On-duty (OD) is time away from class for something the college sends you to or approves: a sports event, a symposium, a hackathon, NSS or NCC duty, or a department activity. Medical leave covers illness, usually with a doctor's certificate.",
+          "Many colleges add approved OD hours back to your attendance, or leave them out of the total, so they do not pull your percentage down. Some cap how many OD hours count, and some only count medical leave in a separate condonation process. Your college handbook or department office has the exact rule."
+        ]
+      },
+      {
+        "heading": "Get approval before, not after",
+        "paragraphs": [
+          "The most common problem is OD that was never formally approved. Ask your class advisor or faculty coordinator how OD is applied for: a form, a portal entry or a signed letter from the event organiser. Submit it before the event, or within the deadline your college sets.",
+          "For medical leave, see a doctor and get a certificate with the dates. Submit it as soon as you are back, not at the end of the semester when shortage lists are being prepared."
+        ]
+      },
+      {
+        "heading": "Keep your own proof",
+        "paragraphs": [
+          "Keep a photo of every approved OD form, participation certificate and medical certificate in one folder on your phone. If the attendance on the portal is wrong later, you can show exactly what was approved and when.",
+          "Note the subjects and hours each leave covered. A full-day OD may cover six different subjects, and each one is counted separately."
+        ]
+      },
+      {
+        "heading": "Track two percentages",
+        "paragraphs": [
+          "Until OD and medical leave are reflected in the official record, track your attendance both ways: counting approved leave as attended, and counting it as absent. If you are above the requirement only in the first view, you depend on the approval being applied, so plan to attend the classes you can.",
+          "In Attendly you can mark those classes so they stand out, and check each subject's percentage with the attendance calculator."
+        ]
+      },
+      {
+        "heading": "If you are still short",
+        "paragraphs": [
+          "If you fall below the requirement even after approved leave, ask early about condonation. Many colleges allow a limited shortfall to be condoned for medical or other genuine reasons, sometimes with a fee and the head of department's approval. Rules vary widely, so ask your department rather than relying on what another college does."
+        ]
+      }
+    ],
+    "related": [
+      "attendance-shortage-what-to-do",
+      "college-attendance-percentage-required",
+      "plan-absences-attendance"
+    ],
+    "byline": "Published December 2026"
+  },
+  {
+    "slug": "attendance-festivals-holidays",
+    "title": "Going Home for Diwali, Onam or Pongal Without Falling Short on Attendance",
+    "description": "Plan festival trips home around your attendance: count the classes you will miss, build a buffer before you leave and catch up when you are back.",
+    "keyword": "attendance during festivals and holidays",
+    "category": "Planning",
+    "alt": "Student desk with a desk calendar, backpack, glowing diyas and string lights",
+    "answer": "Count the classes you will miss in each subject before you book tickets, check whether each subject stays above your college's requirement, and attend every class in the weeks before the trip to build a buffer.",
+    "sections": [
+      {
+        "heading": "Start with the calendar",
+        "paragraphs": [
+          "Festival holidays rarely match travel plans. A two-day official holiday often becomes a week away once you add travel, the days around it and a long journey home. Write down the exact days you will miss, then the classes on each of those days by subject.",
+          "Remember that labs and tutorials can be several hours in one go. Missing one lab can cost as much as three theory classes."
+        ]
+      },
+      {
+        "heading": "Check each subject, not the overall number",
+        "paragraphs": [
+          "Most colleges check attendance per subject. Your overall percentage can look safe while one subject with few classes drops below the line. For each subject, work out the percentage you would have after the trip if you attend everything else until then.",
+          "The attendance calculator shows how many classes you can miss in each subject and still stay above 75 percent or whatever your college requires."
+        ]
+      },
+      {
+        "heading": "Build a buffer before you leave",
+        "paragraphs": [
+          "The weeks before a festival are the best time to be strict about attendance. Every class you attend raises your percentage and makes the trip safer. Avoid using spare absences on small things in the month before you travel.",
+          "If a subject is already close to the line, consider travelling a day later or returning a day earlier for that subject's classes. A cheaper ticket is not worth an attendance shortage."
+        ]
+      },
+      {
+        "heading": "Ask about official leave",
+        "paragraphs": [
+          "Some colleges allow leave for travel to distant home states or for specific festivals, especially when classes are scheduled close to a holiday. Ask your class advisor before you go, and get any approval in writing."
+        ]
+      },
+      {
+        "heading": "Catch up when you are back",
+        "paragraphs": [
+          "Update your attendance records as soon as you return and recheck every subject. Then plan the rest of the semester: how many classes are left and how many you can still miss. One trip is easy to absorb when it is planned; several unplanned ones are what lead to shortage lists."
+        ]
+      }
+    ],
+    "related": [
+      "plan-absences-attendance",
+      "attendance-calculator-classes-can-miss",
+      "reach-75-attendance"
+    ],
+    "byline": "Published December 2026"
+  },
+  {
     "slug": "complete-student-attendance-guide",
     "title": "The Complete Student Guide to Attendance Tracking",
     "description": "A practical guide to attendance formulas, subject tracking, recovery plans, safe targets, and weekly habits.",
