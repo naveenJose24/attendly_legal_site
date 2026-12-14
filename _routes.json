@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "include": [
+    "/tool/*",
+    "/.github/*",
+    "/.gitignore",
+    "/README.md",
+    "/DESIGN.md",
+    "/docs/*",
+    "/premium-audit.json",
+    "/blog/content.json",
+    "/functions/*",
+    "/_routes.json"
+  ],
+  "exclude": []
+}
